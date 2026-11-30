@@ -7,9 +7,9 @@
    "WebSearch"
   ],
   "guardadas": 18,
-  "notas": "Ronda 30/11: portales.json sin cambios (generado 27/11 04:01 UTC), ya evaluado. Indeed: 2 búsquedas (Analista de Cartera remoto; Asistente Administrativa Bogotá) sin ofertas válidas: tesorería/contabilidad o sin salario ni modalidad. Ninguna nueva guardada.",
+  "notas": "Ronda 30/11 mediodía: portales.json sin cambios (generado 27/11). Indeed: 3 búsquedas + 4 detalles (CIFUR, EC Cargo, Innovamos, Info.reclutamiento): todas presenciales, término fijo/obra o labor, contables o salario <2,8M. WebSearch: sin ofertas nuevas válidas. Ninguna nueva guardada.",
   "revisadas": 5321,
-  "ultima_ejecucion": "2026-11-30T07:06:00-05:00"
+  "ultima_ejecucion": "2026-11-30T12:06:00-05:00"
  },
  "ofertas": [
   {
