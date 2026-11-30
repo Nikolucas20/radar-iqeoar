@@ -1,15 +1,15 @@
 {
  "meta": {
-  "descartadas": 5268,
+  "descartadas": 5271,
   "fuentes": [
    "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
    "Indeed (conector)",
    "WebSearch"
   ],
   "guardadas": 18,
-  "notas": "Ronda 30/11 mediodía: portales.json sin cambios (generado 27/11). Indeed: 3 búsquedas + 4 detalles (CIFUR, EC Cargo, Innovamos, Info.reclutamiento): todas presenciales, término fijo/obra o labor, contables o salario <2,8M. WebSearch: sin ofertas nuevas válidas. Ninguna nueva guardada.",
-  "revisadas": 5321,
-  "ultima_ejecucion": "2026-11-30T12:06:00-05:00"
+  "notas": "Ronda 30/11 tarde: portales.json sin cambios (generado 27/11). Indeed: 2 búsquedas remotas (cartera: 0; asistente administrativa: 1 oferta de empresa peruana sin salario, descartada). WebSearch: sin ofertas nuevas válidas. Ninguna nueva guardada.",
+  "revisadas": 5324,
+  "ultima_ejecucion": "2026-11-30T17:06:00-05:00"
  },
  "ofertas": [
   {
