@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 5288,
+    "descartadas": 5300,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 18,
-    "notas": "Ronda 01/12 mañana: portales.json sin cambios (generado 27/11). Indeed: 2 búsquedas (cartera Bogotá: CIFUR presencial y término fijo, Innovamos obra o labor y salario bajo, resto sin salario o fuera de área; remoto administrativa: sin ofertas válidas). WebSearch: sin ofertas nuevas válidas. Ninguna nueva guardada.",
-    "revisadas": 5341,
-    "ultima_ejecucion": "2026-12-01T07:10:00-05:00"
+    "notas": "Ronda 01/12 mediodía: portales.json sin cambios (generado 27/11). Indeed: 3 búsquedas (analista administrativa Bogotá, cartera remoto, asistente administrativa remoto): sin salario/modalidad confirmables (Servialco y Falabella antiguas; La Santé Analista Senior Serv. Administrativos sin salario ni modalidad, no se pudo abrir to.indeed.com por red) o fuera de cargo. WebSearch: sin ofertas nuevas válidas (Freightwise salario bajo, Talycap término fijo). Ninguna nueva guardada.",
+    "revisadas": 5353,
+    "ultima_ejecucion": "2026-12-01T12:06:00-05:00"
   },
   "ofertas": [
     {
