@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 5387,
+    "descartadas": 5401,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 18,
-    "notas": "Ronda 03/12: portales.json sin cambios (27/11). Indeed: 3 búsquedas (admin remoto, cartera Bogotá, asistente admin Bogotá), 6 detalles descartados (CIFUR fijo/presencial; cartera bancaria obra labor $2,45M; Multiempleos $2,05M presencial; Konrad Lorenz presencial; Invercoal presencial; Biotronitech presencial). Ninguna nueva guardada.",
-    "revisadas": 5440,
-    "ultima_ejecucion": "2026-12-03T07:10:00-05:00"
+    "notas": "Ronda 03/12 mediodía: portales.json sin cambios (01/12). Indeed: 3 búsquedas (admin Bogotá, cartera remoto sin resultados, asistente admin remoto) y 2 detalles descartados (MAG Group presencial; GSK/aeronáutica presencial $1,8M). WebSearch: 1 búsqueda sin ofertas nuevas válidas. Ninguna nueva guardada.",
+    "revisadas": 5454,
+    "ultima_ejecucion": "2026-12-03T12:05:00-05:00"
   },
   "ofertas": [
     {
