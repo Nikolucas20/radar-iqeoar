@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 5401,
+    "descartadas": 5434,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 18,
-    "notas": "Ronda 03/12 mediodía: portales.json sin cambios (01/12). Indeed: 3 búsquedas (admin Bogotá, cartera remoto sin resultados, asistente admin remoto) y 2 detalles descartados (MAG Group presencial; GSK/aeronáutica presencial $1,8M). WebSearch: 1 búsqueda sin ofertas nuevas válidas. Ninguna nueva guardada.",
-    "revisadas": 5454,
-    "ultima_ejecucion": "2026-12-03T12:05:00-05:00"
+    "notas": "Ronda 03/12 tarde: portales.json sin cambios (27/11). Indeed: 3 búsquedas (cartera Bogotá, admin remoto, asistente admin Bogotá) y 3 detalles descartados (CIFUR presencial/término fijo; Convergint es proyectos/PMO y pide ingeniería; cartera bancaria obra labor $2,45M presencial). WebSearch: 1 búsqueda sin ofertas nuevas válidas. Ninguna nueva guardada.",
+    "revisadas": 5487,
+    "ultima_ejecucion": "2026-12-03T17:05:00-05:00"
   },
   "ofertas": [
     {
