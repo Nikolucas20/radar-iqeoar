@@ -1,15 +1,15 @@
 {
  "meta": {
-  "descartadas": 5531,
+  "descartadas": 5545,
   "fuentes": [
    "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
    "Indeed (conector)",
    "WebSearch"
   ],
   "guardadas": 18,
-  "notas": "Ronda 07/12 (tarde): portales.json sin cambios (27/11). Indeed: 2 búsquedas (Analista Administrativa Bogotá: resultados ya descartados o financieros/tesorería/facturación; Analista de Cartera remoto: 0). WebSearch: 1 búsqueda sin ofertas verificables nuevas (Adecco exige portugués B1; Manpower obra o labor 2,5M). Magneto no accesible (host bloqueado). Ninguna nueva guardada.",
-  "revisadas": 5584,
-  "ultima_ejecucion": "2026-12-07T12:10:00-05:00"
+  "notas": "Ronda 07/12 (noche): portales.json sin cambios (27/11). Indeed: 2 búsquedas (Analista de Cartera Bogotá: CIFUR término fijo y presencial, MAG GROUP presencial, otras financieras/facturación; Asistente Administrativa remoto: solo oferta de Perú). WebSearch: 1 búsqueda; resultados ya conocidos o con salario <2,8M. Magneto no accesible. Ninguna nueva guardada.",
+  "revisadas": 5598,
+  "ultima_ejecucion": "2026-12-07T17:05:00-05:00"
  },
  "ofertas": [
   {
