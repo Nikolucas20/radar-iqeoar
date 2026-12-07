@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 5494,
+    "descartadas": 5506,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 18,
-    "notas": "Ronda 04/12 tarde: portales.json sin cambios (27/11). Indeed: 3 búsquedas y 3 detalles descartados (Maquimas $1,9M presencial; Mabtronics salario mínimo presencial; 2vr presencial). WebSearch: 1 búsqueda; Adecco cartera bilingüe portugués B1 descartada por requisito de idioma. Ninguna nueva guardada.",
-    "revisadas": 5547,
-    "ultima_ejecucion": "2026-12-04T17:05:00-05:00"
+    "notas": "Ronda 07/12: portales.json sin cambios (27/11). Indeed: 5 búsquedas y 6 detalles descartados (Convergint proyectos exige ingeniería y sin salario/modalidad; MAG Group presencial contable; La Santé término fijo; Grupo Shalom $2M presencial; Ambienciq presencial y facturación; First Image bilingüe inglés indispensable). Ninguna nueva guardada.",
+    "revisadas": 5559,
+    "ultima_ejecucion": "2026-12-07T07:10:00-05:00"
   },
   "ofertas": [
     {
