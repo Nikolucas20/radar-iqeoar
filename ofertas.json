@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 5596,
+    "descartadas": 5621,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 19,
-    "notas": "Ronda 08/12 (mediodía): portales.json sin cambios (27/11). Indeed: 3 búsquedas y 4 detalles; nueva: Godoy Legal (Asistente Administrativa, híbrido, indefinido, sin salario, por_verificar). Descartadas: CIFUR (término fijo, presencial), MAG Group (presencial, facturación), Talento Estratégico ($2,5M, presencial), cargos de tesorería/facturación.",
-    "revisadas": 5650,
-    "ultima_ejecucion": "2026-12-08T12:04:15-05:00"
+    "notas": "Ronda 08/12 (tarde): portales.json sin cambios (27/11). Indeed: 3 búsquedas y 2 detalles; sin ofertas nuevas. Descartadas: La Santé (contrato fijo, Puente Aranda), Convergint (proyectos, sin salario ni modalidad), Esri (ya registrada), cargos de crédito/BI/compensación.",
+    "revisadas": 5675,
+    "ultima_ejecucion": "2026-12-08T17:04:16-05:00"
   },
   "ofertas": [
     {
