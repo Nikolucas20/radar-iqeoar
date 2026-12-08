@@ -1,15 +1,15 @@
 {
  "meta": {
-  "descartadas": 5545,
+  "descartadas": 5567,
   "fuentes": [
    "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
    "Indeed (conector)",
    "WebSearch"
   ],
   "guardadas": 18,
-  "notas": "Ronda 07/12 (noche): portales.json sin cambios (27/11). Indeed: 2 búsquedas (Analista de Cartera Bogotá: CIFUR término fijo y presencial, MAG GROUP presencial, otras financieras/facturación; Asistente Administrativa remoto: solo oferta de Perú). WebSearch: 1 búsqueda; resultados ya conocidos o con salario <2,8M. Magneto no accesible. Ninguna nueva guardada.",
-  "revisadas": 5598,
-  "ultima_ejecucion": "2026-12-07T17:05:00-05:00"
+  "notas": "Ronda 08/12: portales.json sin cambios (27/11). Indeed: 2 búsquedas (Analista Administrativa Bogotá: La Santé contrato fijo y presencial, Convergint sin modalidad y de proyectos, Esri ya guardada, otras financieras; Asistente de Cartera remoto: sin resultados útiles). WebSearch: 1 búsqueda; resultados ya conocidos o salario <2,8M. Ninguna nueva guardada.",
+  "revisadas": 5620,
+  "ultima_ejecucion": "2026-12-08T07:10:00-05:00"
  },
  "ofertas": [
   {
