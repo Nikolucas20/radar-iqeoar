@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 5647,
+    "descartadas": 5672,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 19,
-    "notas": "Ronda 09/12: portales.json sin cambios (27/11). Indeed: 4 búsquedas y 3 detalles; sin ofertas nuevas. Descartadas: MAG Group (presencial), CIFUR (término fijo, presencial), cartera bancaria Info.reclutamiento (obra labor, 2,45 M, presencial), Fundación Libérate (financiera), Convergint y La Santé (ya vistas). WebSearch: 2 búsquedas sin resultados válidos.",
-    "revisadas": 5701,
-    "ultima_ejecucion": "2026-12-09T07:04:32-05:00"
+    "notas": "Ronda 09/12 (tarde): portales.json sin cambios (27/11). Indeed: 6 búsquedas y 2 detalles; sin ofertas nuevas válidas. Descartadas: ICG Consulting (presencial, facturación), Maquimas (presencial, 1,9 M), MAG Group, Esri/La Santé/Convergint (ya vistas), asistentes contables/facturación. WebSearch: 1 búsqueda sin resultados válidos; Computrabajo no accesible por WebFetch.",
+    "revisadas": 5726,
+    "ultima_ejecucion": "2026-12-09T12:04:41-05:00"
   },
   "ofertas": [
     {
