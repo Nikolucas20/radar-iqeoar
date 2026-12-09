@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 5621,
+    "descartadas": 5647,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 19,
-    "notas": "Ronda 08/12 (tarde): portales.json sin cambios (27/11). Indeed: 3 búsquedas y 2 detalles; sin ofertas nuevas. Descartadas: La Santé (contrato fijo, Puente Aranda), Convergint (proyectos, sin salario ni modalidad), Esri (ya registrada), cargos de crédito/BI/compensación.",
-    "revisadas": 5675,
-    "ultima_ejecucion": "2026-12-08T17:04:16-05:00"
+    "notas": "Ronda 09/12: portales.json sin cambios (27/11). Indeed: 4 búsquedas y 3 detalles; sin ofertas nuevas. Descartadas: MAG Group (presencial), CIFUR (término fijo, presencial), cartera bancaria Info.reclutamiento (obra labor, 2,45 M, presencial), Fundación Libérate (financiera), Convergint y La Santé (ya vistas). WebSearch: 2 búsquedas sin resultados válidos.",
+    "revisadas": 5701,
+    "ultima_ejecucion": "2026-12-09T07:04:32-05:00"
   },
   "ofertas": [
     {
@@ -1079,29 +1079,67 @@
       "id": "michael-page-analista-administrativa-proveedores-bogota"
     },
     {
-      "id": "godoy-legal-asistente-administrativa",
       "d": {
-        "titulo": "Asistente Administrativa",
-        "empresa": "Godoy Legal",
-        "url": "https://to.indeed.com/aalv9ykxzdtm",
-        "portal": "Indeed",
-        "fecha_publicacion": "2026-12-01",
-        "fecha_hallada": "2026-12-08",
-        "salario_texto": "No publicado",
-        "salario_cop": null,
-        "salario_max_cop": null,
-        "contrato": "indefinido",
-        "modalidad": "hibrido",
-        "ciudad": "Bogotá",
         "categoria": "por_verificar",
-        "puntaje": 72,
-        "razones": [
-          "Cargo exacto, contrato indefinido e híbrido en Bogotá; piden caja menor, compras y proveedores, que están en su CV.",
-          "No publica salario: confirmar que llegue a $2.800.000. El aviso marca 'empleo presencial' aunque el texto dice híbrido de lunes a viernes; confirmar.",
-          "Rol con apoyo a directivos, agenda y logística de viajes; pide técnico/tecnólogo o estudiante, posible nivel por debajo del suyo."
+        "ciudad": "Bogotá",
+        "contrato": "indefinido",
+        "empresa": "Godoy Legal",
+        "estado": "nueva",
+        "fecha_hallada": "2026-12-08",
+        "fecha_publicacion": "2026-12-01",
+        "fuentes": [
+          {
+            "contrato": "indefinido",
+            "fecha_publicacion": "2026-12-01",
+            "portal": "Indeed",
+            "salario_texto": "No publicado",
+            "url": "https://to.indeed.com/aalv9ykxzdtm"
+          }
         ],
         "kit": {
           "carta": "Equipo de selección:\n\nMe interesa el cargo de Asistente Administrativa en Godoy Legal. [tu razón: una frase sobre por qué esta empresa o cargo]\n\nSu oferta pide manejo de caja menor. En Dentons fortalecí los controles de cajas menores: montos límite, legalizaciones estandarizadas y capacitación a usuarios.\n\nPiden gestión de compras y proveedores. En mi trabajo como Analista Administrativa fui punto de consulta para pagos, anticipos, legalizaciones e informes financieros, dando soporte a varias áreas. También elaboré informes de conciliación para proveedores internacionales.\n\nPiden generar reportes mensuales para cruce con el área financiera y registrar actividades en sistemas internos. Registré, validé y analicé transacciones en el ERP Odoo, con custodia de soportes, y apoyé informes de gestión administrativa y control presupuestal.\n\nAdemás, diseñé manuales de procedimientos para estandarizar el área y facilitar la transferencia de conocimiento.\n\nSoy Profesional en Administración de Empresas (Fundación Universitaria del Área Andina, 2024) y Técnica en Asistencia Administrativa (SENA, 2019). Quedo atenta a su respuesta.\n\nCordialmente,\nJ. Osorio",
+          "encaje": {
+            "motivo": "De 6 imprescindibles: 3 cumple, 2 en parte, 1 sin dato. Vale la pena si el salario llega al mínimo y se aclara si es híbrido.",
+            "requisitos": [
+              {
+                "estado": "cumple",
+                "evidencia": "Fortaleció los controles de cajas menores: montos límite, legalizaciones estandarizadas y capacitación a usuarios.",
+                "requisito": "Manejo de caja menor",
+                "tipo": "imprescindible"
+              },
+              {
+                "estado": "en_parte",
+                "evidencia": "Elaboró informes de conciliación para proveedores internacionales; no se menciona gestión de compras.",
+                "requisito": "Gestión de compras, proveedores y clientes",
+                "tipo": "imprescindible"
+              },
+              {
+                "estado": "cumple",
+                "evidencia": "Apoyó informes de gestión administrativa y control presupuestal; ejecutó conciliaciones periódicas.",
+                "requisito": "Generar reportes mensuales para cruce con el área financiera",
+                "tipo": "imprescindible"
+              },
+              {
+                "estado": "cumple",
+                "evidencia": "Profesional en Administración de Empresas (2024); Tecnóloga en Gestión Empresarial (2021).",
+                "requisito": "Técnico, tecnólogo o estudiante en carreras afines a Administración",
+                "tipo": "imprescindible"
+              },
+              {
+                "estado": "sin_dato",
+                "evidencia": "El CV no lo menciona.",
+                "requisito": "Coordinación de viajes y logística; control de agenda",
+                "tipo": "imprescindible"
+              },
+              {
+                "estado": "en_parte",
+                "evidencia": "Fue punto de consulta para varias áreas; no se menciona recepción.",
+                "requisito": "Atención a recepción y servicio al cliente interno y externo",
+                "tipo": "imprescindible"
+              }
+            ],
+            "veredicto": "intentar"
+          },
           "logros": [
             "Fortaleció los controles de cajas menores: montos límite, legalizaciones estandarizadas y capacitación a usuarios.",
             "Punto de consulta para pagos, anticipos, legalizaciones e informes financieros, dando soporte a varias áreas.",
@@ -1117,66 +1155,28 @@
             "agenda",
             "gestión administrativa"
           ],
-          "encaje": {
-            "requisitos": [
-              {
-                "requisito": "Manejo de caja menor",
-                "tipo": "imprescindible",
-                "estado": "cumple",
-                "evidencia": "Fortaleció los controles de cajas menores: montos límite, legalizaciones estandarizadas y capacitación a usuarios."
-              },
-              {
-                "requisito": "Gestión de compras, proveedores y clientes",
-                "tipo": "imprescindible",
-                "estado": "en_parte",
-                "evidencia": "Elaboró informes de conciliación para proveedores internacionales; no se menciona gestión de compras."
-              },
-              {
-                "requisito": "Generar reportes mensuales para cruce con el área financiera",
-                "tipo": "imprescindible",
-                "estado": "cumple",
-                "evidencia": "Apoyó informes de gestión administrativa y control presupuestal; ejecutó conciliaciones periódicas."
-              },
-              {
-                "requisito": "Técnico, tecnólogo o estudiante en carreras afines a Administración",
-                "tipo": "imprescindible",
-                "estado": "cumple",
-                "evidencia": "Profesional en Administración de Empresas (2024); Tecnóloga en Gestión Empresarial (2021)."
-              },
-              {
-                "requisito": "Coordinación de viajes y logística; control de agenda",
-                "tipo": "imprescindible",
-                "estado": "sin_dato",
-                "evidencia": "El CV no lo menciona."
-              },
-              {
-                "requisito": "Atención a recepción y servicio al cliente interno y externo",
-                "tipo": "imprescindible",
-                "estado": "en_parte",
-                "evidencia": "Fue punto de consulta para varias áreas; no se menciona recepción."
-              }
-            ],
-            "veredicto": "intentar",
-            "motivo": "De 6 imprescindibles: 3 cumple, 2 en parte, 1 sin dato. Vale la pena si el salario llega al mínimo y se aclara si es híbrido."
-          },
           "preguntas": [
             "¿Has coordinado viajes o agendas de directivos? Si lo hiciste, agrégalo a tu CV.",
             "¿Has gestionado compras a proveedores? Si lo hiciste, agrégalo a tu CV.",
             "¿Has atendido recepción? Si lo hiciste, agrégalo a tu CV."
           ]
         },
-        "estado": "nueva",
-        "fuentes": [
-          {
-            "portal": "Indeed",
-            "url": "https://to.indeed.com/aalv9ykxzdtm",
-            "fecha_publicacion": "2026-12-01",
-            "salario_texto": "No publicado",
-            "contrato": "indefinido"
-          }
+        "modalidad": "hibrido",
+        "motivo_fuente": "Única publicación encontrada.",
+        "portal": "Indeed",
+        "puntaje": 72,
+        "razones": [
+          "Cargo exacto, contrato indefinido e híbrido en Bogotá; piden caja menor, compras y proveedores, que están en su CV.",
+          "No publica salario: confirmar que llegue a $2.800.000. El aviso marca 'empleo presencial' aunque el texto dice híbrido de lunes a viernes; confirmar.",
+          "Rol con apoyo a directivos, agenda y logística de viajes; pide técnico/tecnólogo o estudiante, posible nivel por debajo del suyo."
         ],
-        "motivo_fuente": "Única publicación encontrada."
-      }
+        "salario_cop": null,
+        "salario_max_cop": null,
+        "salario_texto": "No publicado",
+        "titulo": "Asistente Administrativa",
+        "url": "https://to.indeed.com/aalv9ykxzdtm"
+      },
+      "id": "godoy-legal-asistente-administrativa"
     }
   ]
 }
