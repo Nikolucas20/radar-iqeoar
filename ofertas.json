@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 5672,
+    "descartadas": 5702,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 19,
-    "notas": "Ronda 09/12 (tarde): portales.json sin cambios (27/11). Indeed: 6 búsquedas y 2 detalles; sin ofertas nuevas válidas. Descartadas: ICG Consulting (presencial, facturación), Maquimas (presencial, 1,9 M), MAG Group, Esri/La Santé/Convergint (ya vistas), asistentes contables/facturación. WebSearch: 1 búsqueda sin resultados válidos; Computrabajo no accesible por WebFetch.",
-    "revisadas": 5726,
-    "ultima_ejecucion": "2026-12-09T12:04:41-05:00"
+    "notas": "Ronda 09/12 (noche): portales.json sin cambios (27/11). Indeed: 5 búsquedas y 4 detalles; sin ofertas nuevas válidas. Descartadas: Info.reclutamiento (obra labor, presencial, 2,45 M), Mabtronics (presencial, SMMLV), Grupo Shalom (presencial, 2 M, CxP), 2vr (presencial), Fundación Libérate (administrativa y financiera), Ambienciq (facturación), MAG Group/Esri/Convergint (ya vistas). Sin WebSearch esta ronda.",
+    "revisadas": 5756,
+    "ultima_ejecucion": "2026-12-09T17:10:00-05:00"
   },
   "ofertas": [
     {
