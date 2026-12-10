@@ -1,15 +1,15 @@
 {
  "meta": {
-  "descartadas": 5726,
+  "descartadas": 5750,
   "fuentes": [
    "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
    "Indeed (conector)",
    "WebSearch"
   ],
   "guardadas": 19,
-  "notas": "Ronda 10/12 (mañana): portales.json sin cambios (27/11). Indeed: 3 búsquedas y 4 detalles; WebSearch: 1. Sin ofertas nuevas válidas. Descartadas: Parking Experts (presencial, inventario/compras), Talento Estratégico (presencial, 2,5 M), Tecnoprecision (presencial, término fijo, 1,8 M), CIFUR (presencial, término fijo), TALYCAP (administrativa y financiera, término fijo), resto ya vistas o fuera de cargo.",
-  "revisadas": 5780,
-  "ultima_ejecucion": "2026-12-10T07:10:00-05:00"
+  "notas": "Ronda 10/12 (mediodía): portales.json sin cambios (27/11). Indeed: 4 búsquedas y 5 detalles; WebSearch: 2. WebFetch no pudo abrir Magneto/Computrabajo (dominios bloqueados). Sin ofertas nuevas válidas. Descartadas: ICG Consulting (presencial, facturación), MAG GROUP (presencial, operativa/contable), La Santé (término fijo), Convergint (proyectos, sin salario), Info.reclutamiento (obra labor, 2,45 M, presencial), resto ya vistas o fuera de cargo. Pistas sin verificar por falta de acceso: Adecco analista de cartera bilingüe portugués (híbrido/indefinido) y Magneto analista de cobro.",
+  "revisadas": 5804,
+  "ultima_ejecucion": "2026-12-10T12:10:00-05:00"
  },
  "ofertas": [
   {
