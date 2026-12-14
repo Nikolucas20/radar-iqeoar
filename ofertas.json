@@ -1,15 +1,15 @@
 {
  "meta": {
-  "descartadas": 5932,
+  "descartadas": 5956,
   "fuentes": [
    "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
    "Indeed (conector)",
    "WebSearch"
   ],
   "guardadas": 19,
-  "notas": "Ronda 14/12 (tarde): portales.json sin cambios (27/11). Indeed: 4 búsquedas y 3 detalles; 4 WebSearch. Sin ofertas nuevas válidas. Descartadas: MAG Group (presencial, operativa/facturación), La Santé (término fijo, presencial), Convergint (sin modalidad/salario/contrato, pide ingeniería). Pendiente revisar manualmente: Forjar Inversiones (Analista de Cartera y Administrativo, sin modalidad) https://to.indeed.com/aazp8xbhk6ps ; Adecco cartera bilingüe portugués B1 (híbrido/indefinido, exige portugués).",
-  "revisadas": 6012,
-  "ultima_ejecucion": "2026-12-14T12:04:18-05:00"
+  "notas": "Ronda 14/12 (noche): portales.json sin cambios (27/11). Indeed: 4 búsquedas y 3 detalles; 1 WebSearch. Sin ofertas nuevas válidas. Descartadas: ICG Consulting (presencial, facturación), GSK/aeronáutica (presencial, $1,8 M), Brigard Urrutia Cartera y Facturación (sin modalidad ni salario, facturación, inglés B2). Pendiente revisar manualmente: Forjar Inversiones (Analista de Cartera y Administrativo, sin modalidad) https://to.indeed.com/aazp8xbhk6ps ; Adecco cartera bilingüe portugués B1 (híbrido/indefinido, exige portugués).",
+  "revisadas": 6036,
+  "ultima_ejecucion": "2026-12-14T17:04:42-05:00"
  },
  "ofertas": [
   {
