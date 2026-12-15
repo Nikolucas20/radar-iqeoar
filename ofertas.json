@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 5980,
+    "descartadas": 5994,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 19,
-    "notas": "Ronda 15/12 mediodía: portales.json sin cambios (27/11). Indeed: 2 búsquedas y 2 detalles. Sin ofertas nuevas válidas. Descartadas: Tecnoprecision (presencial, término fijo, $1,8 M), Konrad Lorenz (presencial). Pendiente manual: Forjar Inversiones (Analista de Cartera y Administrativo, sin modalidad) https://to.indeed.com/aakxfjvb7gtd ; Adecco cartera bilingüe portugués B1 (híbrido/indefinido); Magneto Analista de Gestión de Cobro híbrido Bogotá (salario a convenir) https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro",
-    "revisadas": 6070,
-    "ultima_ejecucion": "2026-12-15T12:04:15-05:00"
+    "notas": "Ronda 15/12 tarde: portales.json sin cambios (27/11). Indeed: 3 búsquedas y 4 detalles. Sin ofertas nuevas válidas. Descartadas: ICG Consulting (presencial, facturación), MAG Group (presencial), Info.reclutamiento cartera (obra labor, $2,45 M, presencial). Pendiente manual: Forjar Inversiones (Analista de Cartera y Administrativo, $3,2 M, indefinido/fijo según empresa, sin modalidad; sector inmobiliario) https://to.indeed.com/aadxnldxt6r8 ; Adecco cartera bilingüe portugués B1 (híbrido/indefinido); Magneto Analista de Gestión de Cobro híbrido Bogotá (salario a convenir) https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro",
+    "revisadas": 6084,
+    "ultima_ejecucion": "2026-12-15T17:04:10-05:00"
   },
   "ofertas": [
     {
