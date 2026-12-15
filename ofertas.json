@@ -1,15 +1,15 @@
 {
  "meta": {
-  "descartadas": 5956,
+  "descartadas": 5978,
   "fuentes": [
    "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
    "Indeed (conector)",
    "WebSearch"
   ],
   "guardadas": 19,
-  "notas": "Ronda 14/12 (noche): portales.json sin cambios (27/11). Indeed: 4 búsquedas y 3 detalles; 1 WebSearch. Sin ofertas nuevas válidas. Descartadas: ICG Consulting (presencial, facturación), GSK/aeronáutica (presencial, $1,8 M), Brigard Urrutia Cartera y Facturación (sin modalidad ni salario, facturación, inglés B2). Pendiente revisar manualmente: Forjar Inversiones (Analista de Cartera y Administrativo, sin modalidad) https://to.indeed.com/aazp8xbhk6ps ; Adecco cartera bilingüe portugués B1 (híbrido/indefinido, exige portugués).",
-  "revisadas": 6036,
-  "ultima_ejecucion": "2026-12-14T17:04:42-05:00"
+  "notas": "Ronda 15/12: portales.json sin cambios (27/11). Indeed: 5 búsquedas y 6 detalles; 2 WebSearch. Sin ofertas nuevas válidas. Descartadas: OCA Global (obra o labor, $1,8 M), Parking Experts (presencial), Talento Estratégico (presencial, $2,5 M), MAG Group (presencial, facturación), Flamingo (término fijo, $2,1 M), Convergint (analista de proyectos, ingeniería, sin salario ni modalidad). Pendiente manual: Forjar Inversiones (Analista de Cartera y Administrativo, sin modalidad) https://to.indeed.com/aakxfjvb7gtd ; Adecco cartera bilingüe portugués B1 (híbrido/indefinido); Magneto Analista de Gestión de Cobro híbrido Bogotá (salario a convenir) https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro",
+  "revisadas": 6058,
+  "ultima_ejecucion": "2026-12-15T07:10:00-05:00"
  },
  "ofertas": [
   {
