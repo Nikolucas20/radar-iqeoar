@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 6185,
+    "descartadas": 6225,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 19,
-    "notas": "Ronda 17/12 tarde: portales.json sin cambios (27/11). Indeed: 5 búsquedas y 4 detalles; WebSearch: 1. Sin ofertas nuevas válidas (MAG Group, ICG Consulting, Maquimas $1,9M y Panamericana de Viajes $2,12M: presenciales/bajo salario; Asistente de oficina bilingüe remoto Miami: no es cargo objetivo; resto tesorería/finanzas o ya revisadas). Pendientes manuales previos: Forjar Inversiones https://to.indeed.com/aadxnldxt6r8 ; Magneto Analista de Gestión de Cobro híbrido https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Computrabajo Analista de Cartera bilingüe portugués B1 híbrido/indefinido (Adecco).",
-    "revisadas": 6275,
-    "ultima_ejecucion": "2026-12-17T12:04:33-05:00"
+    "notas": "Ronda 17/12 noche: portales.json sin cambios (27/11). Indeed: 6 búsquedas y 4 detalles; WebSearch: 3. Sin ofertas nuevas válidas (Protección Analista de Cartera $3,2M indefinido pero presencial; Qnt cobranza: presencial/prestación de servicios $2,6M; CIFUR: término fijo presencial; Convergint: proyectos, ingeniería, sin salario ni modalidad; Fiducoldex: presencial). Pendientes manuales previos: Forjar Inversiones https://to.indeed.com/aadxnldxt6r8 ; Magneto Analista de Gestión de Cobro híbrido https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Computrabajo Analista de Cartera bilingüe portugués B1 híbrido/indefinido (Adecco).",
+    "revisadas": 6315,
+    "ultima_ejecucion": "2026-12-17T17:06:00-05:00"
   },
   "ofertas": [
     {
