@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 6100,
+    "descartadas": 6145,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 19,
-    "notas": "Ronda 16/12 noche: portales.json sin cambios (27/11). Indeed: 6 búsquedas y 2 detalles; WebSearch: 1. Sin ofertas nuevas válidas (Protección Analista de Cartera: presencial; CIFUR: término fijo y presencial; MAG Group, Talento Estratégico, ICG: ya revisadas). Pendientes manuales previos: Forjar Inversiones https://to.indeed.com/aadxnldxt6r8 ; Magneto Analista de Gestión de Cobro híbrido https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Computrabajo Analista de Cartera bilingüe portugués B1 híbrido/indefinido.",
-    "revisadas": 6190,
-    "ultima_ejecucion": "2026-12-16T17:04:17-05:00"
+    "notas": "Ronda 17/12 mañana: portales.json sin cambios (27/11). Indeed: 10 búsquedas y 5 detalles; WebSearch: 2. Sin ofertas nuevas válidas (Info.reclutamiento Analista de cartera: obra labor, presencial, $2,45M; Convergint: pide ingeniería y no indica modalidad; Accuro y Aritur: presenciales/bajo salario; QNT: prestación de servicios presencial; resto tesorería/finanzas/contabilidad o ya revisadas). Pendientes manuales previos: Forjar Inversiones https://to.indeed.com/aadxnldxt6r8 ; Magneto Analista de Gestión de Cobro híbrido https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Computrabajo Analista de Cartera bilingüe portugués B1 híbrido/indefinido (Adecco).",
+    "revisadas": 6235,
+    "ultima_ejecucion": "2026-12-17T07:04:18-05:00"
   },
   "ofertas": [
     {
