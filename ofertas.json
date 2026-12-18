@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 6265,
+    "descartadas": 6295,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 19,
-    "notas": "Ronda 18/12: portales.json sin cambios (27/11). Indeed: 6 búsquedas y 8 detalles; WebSearch: 2. Sin ofertas nuevas válidas (OCA Global fijo $1,8M; Talento Estratégico presencial; Aintercarga sin salario ni modalidad y sin contrato explícito; MAG Group, ICG, Flamingo, Panamericana y Maquimas presenciales y/o salario <2,8M). Pendientes manuales previos: Forjar Inversiones https://to.indeed.com/aadxnldxt6r8 ; Magneto Analista de Gestión de Cobro híbrido https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Computrabajo Analista de Cartera bilingüe portugués B1 híbrido/indefinido (Adecco).",
-    "revisadas": 6355,
-    "ultima_ejecucion": "2026-12-18T07:06:00-05:00"
+    "notas": "Ronda 18/12 (tarde): portales.json sin cambios (27/11). Indeed: 4 búsquedas y 5 detalles; WebSearch: 2. Sin ofertas nuevas válidas (maderformas presencial $1,75M; Qnt call center presencial por prestación de servicios; CIFUR fijo y presencial; Parking Experts presencial; Axity presencial fuera de Bogotá). Pendientes manuales previos: Forjar Inversiones https://to.indeed.com/aadxnldxt6r8 ; Magneto Analista de Gestión de Cobro híbrido https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Computrabajo Analista de Cartera bilingüe portugués B1 híbrido/indefinido (Adecco).",
+    "revisadas": 6385,
+    "ultima_ejecucion": "2026-12-18T12:05:00-05:00"
   },
   "ofertas": [
     {
