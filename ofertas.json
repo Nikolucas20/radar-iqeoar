@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 6335,
+    "descartadas": 6375,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 19,
-    "notas": "Ronda 18/12 (noche): portales.json sin cambios (27/11). Indeed: 4 búsquedas y 5 detalles; WebSearch: 2. Sin ofertas nuevas válidas (MAG Group, Maquimas $1,9M, 2vr, ICG, Mabtronics: presenciales y/o salario bajo). Pendientes manuales previos: Forjar Inversiones https://to.indeed.com/aadxnldxt6r8 ; Magneto Analista de Gestión de Cobro híbrido https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Computrabajo Analista de Cartera bilingüe portugués B1 híbrido/indefinido (Adecco).",
-    "revisadas": 6425,
-    "ultima_ejecucion": "2026-12-18T17:05:00-05:00"
+    "notas": "Ronda 21/12: portales.json sin cambios (27/11, desactualizado). Indeed: 8 búsquedas y 9 detalles; WebSearch: 3. Sin ofertas nuevas válidas (Protección Analista de Cartera $3,2M indefinido pero presencial; Info.reclutamiento $1,83M obra o labor presencial; GSK/maderformas/Panamericana/Shalom/Aintercarga/Talento Estratégico: presenciales y/o salario bajo; QNT prestación de servicios). Pendientes manuales previos: Forjar Inversiones https://to.indeed.com/aadxnldxt6r8 ; Magneto Analista de Gestión de Cobro híbrido https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Computrabajo Analista de Cartera bilingüe portugués B1 híbrido/indefinido (Adecco); Chubb Seguros Analista Administrativo híbrido indefinido (salario confidencial, sin verificar).",
+    "revisadas": 6465,
+    "ultima_ejecucion": "2026-12-21T07:05:00-05:00"
   },
   "ofertas": [
     {
