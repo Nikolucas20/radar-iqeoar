@@ -1,15 +1,15 @@
 {
  "meta": {
-  "descartadas": 6539,
+  "descartadas": 6568,
   "fuentes": [
    "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
    "Indeed (conector)",
    "WebSearch"
   ],
   "guardadas": 2,
-  "notas": "Ronda 22/12 (12:00): portales.json sin cambios (27/11, desactualizado). Indeed: 6 búsquedas y 6 detalles; descartadas por presencial: Protección Analista de Cartera ($3,2 M indefinido, presencial), MAG Group, Talento Estratégico ($2,5 M), ICG, Aintercarga; OCA Global término fijo y $1,8 M. WebSearch: 3 búsquedas sin ofertas nuevas válidas. Pendientes manuales: Brigard Urrutia Analista Cartera y Facturación https://to.indeed.com/aaprkn7s6fcf ; Forjar Inversiones https://to.indeed.com/aadxnldxt6r8 ; Magneto Analista de Gestión de Cobro híbrido https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Computrabajo Analista de Cartera bilingüe portugués B1 híbrido/indefinido (Adecco); Chubb Seguros Analista Administrativo híbrido indefinido (salario confidencial).",
-  "revisadas": 6632,
-  "ultima_ejecucion": "2026-12-22T12:08:00-05:00"
+  "notas": "Ronda 22/12 (17:00): portales.json sin cambios (27/11, desactualizado). Indeed: 4 búsquedas y 4 detalles, sin ofertas nuevas válidas. Descartadas: Comeco Analista Senior de Cartera (presencial), Parking Experts Asistente Administrativa (presencial), Convergint Analista Administrativo de Proyectos (perfil ingeniería, modalidad no indicada, sin salario). Pendientes manuales: Brigard Urrutia Analista Cartera y Facturación (inglés B2, modalidad y salario no publicados) https://to.indeed.com/aaj22hrh2zqd ; Forjar Inversiones https://to.indeed.com/aadxnldxt6r8 ; Magneto Analista de Gestión de Cobro híbrido https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Computrabajo Analista de Cartera bilingüe (Adecco); Chubb Seguros Analista Administrativo híbrido indefinido (salario confidencial).",
+  "revisadas": 6661,
+  "ultima_ejecucion": "2026-12-22T17:04:09-05:00"
  },
  "ofertas": [
   {
