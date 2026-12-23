@@ -1,15 +1,15 @@
 {
  "meta": {
-  "descartadas": 6568,
+  "descartadas": 6613,
   "fuentes": [
    "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
    "Indeed (conector)",
    "WebSearch"
   ],
   "guardadas": 2,
-  "notas": "Ronda 22/12 (17:00): portales.json sin cambios (27/11, desactualizado). Indeed: 4 búsquedas y 4 detalles, sin ofertas nuevas válidas. Descartadas: Comeco Analista Senior de Cartera (presencial), Parking Experts Asistente Administrativa (presencial), Convergint Analista Administrativo de Proyectos (perfil ingeniería, modalidad no indicada, sin salario). Pendientes manuales: Brigard Urrutia Analista Cartera y Facturación (inglés B2, modalidad y salario no publicados) https://to.indeed.com/aaj22hrh2zqd ; Forjar Inversiones https://to.indeed.com/aadxnldxt6r8 ; Magneto Analista de Gestión de Cobro híbrido https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Computrabajo Analista de Cartera bilingüe (Adecco); Chubb Seguros Analista Administrativo híbrido indefinido (salario confidencial).",
-  "revisadas": 6661,
-  "ultima_ejecucion": "2026-12-22T17:04:09-05:00"
+  "notas": "Ronda 23/12 (07:00): portales.json sin cambios (27/11, desactualizado). Indeed: 11 búsquedas y 6 detalles, sin ofertas nuevas válidas. Descartadas: Protección Analista de Cartera (presencial, $3,2M), maderformas Analista Administrativo (presencial, $1,75M), Grupo Shalom Asistente de Cartera (presencial, $2M), Fundación Líbere Analista Administrativa y Financiera (presencial), Mabtronics Asistente Administrativa (presencial, SMMLV), ICG Consulting (presencial). WebSearch: 2 búsquedas, sin ofertas de diciembre válidas (Freightwise híbrido indefinido $2-2,5M < umbral). Pendientes manuales de rondas previas: Brigard Urrutia Analista Cartera y Facturación (inglés B2, modalidad y salario no publicados) https://to.indeed.com/aaj22hrh2zqd ; Forjar Inversiones https://to.indeed.com/aadxnldxt6r8 ; Magneto Analista de Gestión de Cobro híbrido https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Computrabajo Analista de Cartera bilingüe (Adecco); Chubb Seguros Analista Administrativo híbrido indefinido (salario confidencial).",
+  "revisadas": 6706,
+  "ultima_ejecucion": "2026-12-23T07:04:17-05:00"
  },
  "ofertas": [
   {
