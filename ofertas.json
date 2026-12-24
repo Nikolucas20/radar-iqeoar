@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 6734,
+    "descartadas": 6805,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 4,
-    "notas": "Ronda 23/12 (17:00): portales.json actualizado (23/12): 59 ofertas evaluadas; solo 2 pasan filtros (Fiberglass Analista de Cartera, por verificar; Atlas Copco Especialista de crédito y cobranza, cumple con muro de inglés C1). Descartadas por presencial, término fijo/obra o labor, salario menor o modalidad no publicada (Activos y Finanzas, Nexsys, Wesco, Autofinanciera, Colsubsidio, Computrabajo varias). Indeed: 5 búsquedas y 2 detalles (Protección y Comeco, ambas presenciales). Pendientes manuales: Brigard Urrutia Analista Cartera y Facturación https://to.indeed.com/aazzh9gcx2pg ; Chubb Seguros Analista Administrativo híbrido indefinido (salario confidencial); Magneto Analista de Gestión de Cobro híbrido https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Stefanini Analista de Cartera (LinkedIn, sin salario ni modalidad) https://www.linkedin.com/jobs/view/4503135449 .",
-    "revisadas": 6831,
-    "ultima_ejecucion": "2026-12-23T17:10:00-05:00"
+    "notas": "Ronda 24/12 (07:00): portales.json sin cambios desde el 23/12 (generado 18:27 UTC), ya evaluado. Indeed: 4 búsquedas y 4 detalles; todas descartadas (Grupo Shalom presencial y $2,65M; La Dolcezza presencial y $2,5M; Talento Estratégico presencial y $2,5M; Aintercarga sin salario ni modalidad publicados). Magneto no accesible desde este entorno (host no permitido). Sin ofertas nuevas. Pendientes manuales anteriores: Brigard Urrutia Analista Cartera y Facturación https://to.indeed.com/aazzh9gcx2pg ; Magneto Analista de Gestión de Cobro https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Stefanini Analista de Cartera https://www.linkedin.com/jobs/view/4503135449 ; Adecco Analista de Cartera Bilingüe Portugués B1 (híbrido, indefinido; muro de idioma).",
+    "revisadas": 6902,
+    "ultima_ejecucion": "2026-12-24T07:10:00-05:00"
   },
   "ofertas": [
     {
