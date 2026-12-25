@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 7313,
+    "descartadas": 7375,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 4,
-    "notas": "Ronda 25/12 (12:04): portales.json sin cambios (generado 25/12 01:56 UTC), ya evaluado en la ronda anterior. Sin ofertas nuevas válidas. Indeed: 2 búsquedas y 3 detalles; Grupo Protección Analista de Cartera $3,2M indefinido pero 100% presencial; Comeco Analista Senior de Cartera presencial; Grupo Shalom Asistente de Cartera $2,65M presencial y con cuentas por pagar. Famisanar Analista Conciliaciones Cartera ($4-4,5M, híbrido) trae 'Contrato Definido' (término fijo) y es conciliación contable: descartada. Ascensus Asistente Administrativa Dpto. Legal (zona norte, $4,2M, híbrido, indefinido según búsqueda web) no verificable: elempleo y Magneto no resuelven desde este entorno (hay que permitir esos dominios en la red de la sesión); fecha de publicación desconocida. Rentokil Analista de Cartera Senior: indefinido, salario a convenir, modalidad no confirmada. Pendientes manuales anteriores: Brigard Urrutia Analista Cartera y Facturación https://to.indeed.com/aazzh9gcx2pg ; Magneto Analista de Gestión de Cobro https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Stefanini Analista de Cartera https://www.linkedin.com/jobs/view/4503135449 ; Adecco Analista de Cartera Bilingüe Portugués B1 (híbrido, indefinido; muro de idioma); La Ascensión Asistente de Cartera https://www.linkedin.com/jobs/view/4505686519 ; Rentokil Analista de Cartera Senior (Computrabajo, Bogotá, indefinido).",
-    "revisadas": 7410,
-    "ultima_ejecucion": "2026-12-25T12:04:15-05:00"
+    "notas": "Ronda 25/12 (17:04): portales.json nuevo (generado 25/12 18:15 UTC, 62 ofertas). Ninguna nueva válida: casi todas Computrabajo/LinkedIn con obra o labor, término fijo, salario <$2,8M, presenciales, cargos fuera de los 4 o de HR/finanzas. Indeed: 2 búsquedas remoto (sin resultados útiles). Sin verificar por falta de modalidad en la descripción: Rentokil Analista de Cartera Senior (indefinido, salario a convenir, Computrabajo/LinkedIn 4506187989); Analista administrativo agencia de marketing $2,8M+comisiones indefinido (Computrabajo, funciones de verificación de pagos y cobro, modalidad no indicada). Marsh Analista de Operaciones en Seguros (híbrido) es solo para personas con discapacidad certificada y no es de los 4 cargos. Pendientes manuales anteriores: Brigard Urrutia Analista Cartera y Facturación https://to.indeed.com/aazzh9gcx2pg ; Magneto Analista de Gestión de Cobro https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Stefanini Analista de Cartera https://www.linkedin.com/jobs/view/4503135449 ; La Ascensión Asistente de Cartera https://www.linkedin.com/jobs/view/4505686519 ; Ascensus Asistente Administrativa Dpto. Legal (híbrido, $4,2M, no verificable).",
+    "revisadas": 7472,
+    "ultima_ejecucion": "2026-12-25T17:04:19-05:00"
   },
   "ofertas": [
     {
