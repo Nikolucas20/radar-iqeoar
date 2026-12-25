@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 7163,
+    "descartadas": 7243,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 4,
-    "notas": "Ronda 24/12 (17:00): portales.json regenerado 18:16 UTC (elempleo 1, LinkedIn 21, Computrabajo 40 para evaluar; descripciones truncadas a 1300 caracteres, sin salario/modalidad en la mayoría). Descartadas/no verificables: Famisanar Analista Conciliaciones Cartera ($4-4,5M híbrido) con 'Contrato Definido' (término fijo) y funciones contables; La Ascensión Asistente de Cartera (indefinido, salario y modalidad no visibles, incluye facturación y atención a agencias); Rentokil Analista de Cartera Senior (indefinido, salario a convenir, modalidad no visible); Computrabajo Analista administrativo $2,8M+comisiones (agencia de marketing, modalidad no indicada, funciones de verificación de pagos y cobro). Indeed: 4 búsquedas y 4 detalles; La Dolceza $2,5M presencial; Grupo Shalom $2,65M presencial; Mabtronics salario mínimo presencial; Fundación Libérate presencial. WebSearch: 3 búsquedas sin ofertas nuevas válidas. Sin ofertas nuevas. Pendientes manuales anteriores: Brigard Urrutia Analista Cartera y Facturación https://to.indeed.com/aazzh9gcx2pg ; Magneto Analista de Gestión de Cobro https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Stefanini Analista de Cartera https://www.linkedin.com/jobs/view/4503135449 ; Adecco Analista de Cartera Bilingüe Portugués B1 (híbrido, indefinido; muro de idioma); La Ascensión Asistente de Cartera https://www.linkedin.com/jobs/view/4505686519 ; Rentokil Analista de Cartera Senior (Computrabajo, Bogotá, indefinido).",
-    "revisadas": 7260,
-    "ultima_ejecucion": "2026-12-24T17:10:00-05:00"
+    "notas": "Ronda 25/12 (07:04): portales.json 25/12 01:56 UTC (elempleo 1, LinkedIn 21, Computrabajo 41 para evaluar; descripciones truncadas). Sin ofertas nuevas válidas. Descartadas/no verificables: Computrabajo Analista de cartera/escrituración ($2,8M indefinido, modalidad no visible); Analista Administrativo agencia de marketing $2,8M+comisiones (pagos/cobro); Analista Administrativa presidencia $2,8M obra o labor; Analista SAC $3M obra o labor; Colsubsidio Analista Administrativo $4,3M término fijo; Serdan Analista Cartera $3M obra o labor; Activos y Finanzas Analista de cartera $2,5M, fijo y 100% presencial; Analista adm. relaciones laborales $3,2M (cargo de Gestión Humana, no es uno de los 4). Indeed: 3 búsquedas y 2 detalles; Info.reclutamiento $1,83M obra o labor presencial; maderformas $1,75M presencial. WebSearch: 2 búsquedas; Fiducoldex Analista Administrativo (elempleo, $2,5-3M o $3,1M, modalidad no confirmada) sin verificar. Pendientes manuales anteriores: Brigard Urrutia Analista Cartera y Facturación https://to.indeed.com/aazzh9gcx2pg ; Magneto Analista de Gestión de Cobro https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Stefanini Analista de Cartera https://www.linkedin.com/jobs/view/4503135449 ; Adecco Analista de Cartera Bilingüe Portugués B1 (híbrido, indefinido; muro de idioma); La Ascensión Asistente de Cartera https://www.linkedin.com/jobs/view/4505686519 ; Rentokil Analista de Cartera Senior (Computrabajo, Bogotá, indefinido).",
+    "revisadas": 7340,
+    "ultima_ejecucion": "2026-12-25T07:04:53-05:00"
   },
   "ofertas": [
     {
