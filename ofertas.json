@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 7243,
+    "descartadas": 7313,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 4,
-    "notas": "Ronda 25/12 (07:04): portales.json 25/12 01:56 UTC (elempleo 1, LinkedIn 21, Computrabajo 41 para evaluar; descripciones truncadas). Sin ofertas nuevas válidas. Descartadas/no verificables: Computrabajo Analista de cartera/escrituración ($2,8M indefinido, modalidad no visible); Analista Administrativo agencia de marketing $2,8M+comisiones (pagos/cobro); Analista Administrativa presidencia $2,8M obra o labor; Analista SAC $3M obra o labor; Colsubsidio Analista Administrativo $4,3M término fijo; Serdan Analista Cartera $3M obra o labor; Activos y Finanzas Analista de cartera $2,5M, fijo y 100% presencial; Analista adm. relaciones laborales $3,2M (cargo de Gestión Humana, no es uno de los 4). Indeed: 3 búsquedas y 2 detalles; Info.reclutamiento $1,83M obra o labor presencial; maderformas $1,75M presencial. WebSearch: 2 búsquedas; Fiducoldex Analista Administrativo (elempleo, $2,5-3M o $3,1M, modalidad no confirmada) sin verificar. Pendientes manuales anteriores: Brigard Urrutia Analista Cartera y Facturación https://to.indeed.com/aazzh9gcx2pg ; Magneto Analista de Gestión de Cobro https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Stefanini Analista de Cartera https://www.linkedin.com/jobs/view/4503135449 ; Adecco Analista de Cartera Bilingüe Portugués B1 (híbrido, indefinido; muro de idioma); La Ascensión Asistente de Cartera https://www.linkedin.com/jobs/view/4505686519 ; Rentokil Analista de Cartera Senior (Computrabajo, Bogotá, indefinido).",
-    "revisadas": 7340,
-    "ultima_ejecucion": "2026-12-25T07:04:53-05:00"
+    "notas": "Ronda 25/12 (12:04): portales.json sin cambios (generado 25/12 01:56 UTC), ya evaluado en la ronda anterior. Sin ofertas nuevas válidas. Indeed: 2 búsquedas y 3 detalles; Grupo Protección Analista de Cartera $3,2M indefinido pero 100% presencial; Comeco Analista Senior de Cartera presencial; Grupo Shalom Asistente de Cartera $2,65M presencial y con cuentas por pagar. Famisanar Analista Conciliaciones Cartera ($4-4,5M, híbrido) trae 'Contrato Definido' (término fijo) y es conciliación contable: descartada. Ascensus Asistente Administrativa Dpto. Legal (zona norte, $4,2M, híbrido, indefinido según búsqueda web) no verificable: elempleo y Magneto no resuelven desde este entorno (hay que permitir esos dominios en la red de la sesión); fecha de publicación desconocida. Rentokil Analista de Cartera Senior: indefinido, salario a convenir, modalidad no confirmada. Pendientes manuales anteriores: Brigard Urrutia Analista Cartera y Facturación https://to.indeed.com/aazzh9gcx2pg ; Magneto Analista de Gestión de Cobro https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Stefanini Analista de Cartera https://www.linkedin.com/jobs/view/4503135449 ; Adecco Analista de Cartera Bilingüe Portugués B1 (híbrido, indefinido; muro de idioma); La Ascensión Asistente de Cartera https://www.linkedin.com/jobs/view/4505686519 ; Rentokil Analista de Cartera Senior (Computrabajo, Bogotá, indefinido).",
+    "revisadas": 7410,
+    "ultima_ejecucion": "2026-12-25T12:04:15-05:00"
   },
   "ofertas": [
     {
