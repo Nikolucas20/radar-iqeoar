@@ -1,15 +1,15 @@
 {
  "meta": {
-  "descartadas": 7493,
+  "descartadas": 7581,
   "fuentes": [
    "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
    "Indeed (conector)",
    "WebSearch"
   ],
-  "guardadas": 4,
-  "notas": "Ronda 28/12 (12:04): portales.json sin cambios (generado 26/12 01:52 UTC, ya evaluado). Indeed (3 búsquedas, 25 resultados) y 1 WebSearch (sin resultados de Workday). Ninguna nueva válida: presenciales (ICG, La Dolcezza $2,5M, Maderformas $1,75M, Hedaga término fijo $2,5M), salario <$2,8M. Sin datos suficientes: Info.reclutamiento Analista Administrativo Bancario - Control Presupuestal (https://to.indeed.com/aax66dwk24sh, sin salario/modalidad) y Protección Analista de Cartera (presencial). Se conservan los pendientes manuales de la ronda de las 07:04: Brigard Urrutia Analista Cartera y Facturación https://to.indeed.com/aa2ybd4gcbs4 (sin salario ni modalidad, pide inglés B2, incluye facturación); Magneto Analista de Gestión de Cobro; Stefanini Analista de Cartera https://www.linkedin.com/jobs/view/4503135449 ; Computrabajo Analista de Cartera Bilingüe Portugués B1 híbrido indefinido.",
-  "revisadas": 7590,
-  "ultima_ejecucion": "2026-12-28T12:04:25-05:00"
+  "guardadas": 5,
+  "notas": "Ronda 28/12 (17:04): portales.json nuevo (21:56 UTC): 64 ofertas evaluadas; guardada Famisanar Analista Conciliaciones Cartera (contrato 'Definido', por verificar). Indeed: 4 búsquedas; Shalom Analista de Cartera $2,65M presencial y Empresa Colombiana de Logistica presencial, descartadas. Pendientes manuales (sin modalidad/salario publicado): Seguros Falabella Analista Administrativo https://www.linkedin.com/jobs/view/ (LinkedIn, gestión de proveedores y control presupuestal, Bogotá); La Ascensión Asistente de Cartera (indefinido, SAP, incluye facturación); Rentokil Analista de Cartera Senior; Stefanini Analista de Cartera https://www.linkedin.com/jobs/view/4503135449 ; Brigard Urrutia Analista Cartera y Facturación https://to.indeed.com/aa2ybd4gcbs4 ; Computrabajo Analista de Cartera Bilingüe Portugués B1.",
+  "revisadas": 7680,
+  "ultima_ejecucion": "2026-12-28T17:05:02-05:00"
  },
  "ofertas": [
   {
@@ -428,6 +428,105 @@
      }
     ],
     "motivo_fuente": "Única publicación encontrada."
+   }
+  },
+  {
+   "id": "famisanar-analista-conciliaciones-cartera-bogota",
+   "d": {
+    "titulo": "Analista Conciliaciones Cartera - Bogotá",
+    "empresa": "FAMISANAR",
+    "url": "https://www.elempleo.com/co/ofertas-trabajo/analista-conciliaciones-cartera-bogota-1886812579",
+    "portal": "elempleo",
+    "fecha_publicacion": "2026-12-22",
+    "fecha_hallada": "2026-12-28",
+    "salario_texto": "$4 a $4,5 millones",
+    "salario_cop": 4000000,
+    "salario_max_cop": 4500000,
+    "contrato": null,
+    "modalidad": "hibrido",
+    "ciudad": "Bogotá",
+    "categoria": "por_verificar",
+    "puntaje": 74,
+    "razones": [
+     "Cartera con prestadores y proveedores; híbrido en Bogotá y salario de $4 a $4,5 M.",
+     "El contrato figura como \"Contrato Definido\": confirma si es indefinido o a término fijo antes de postular.",
+     "Parte de las funciones son contables (cruces, notas débito/crédito, cuentas contables); revisa que sea cartera y no contabilidad."
+    ],
+    "kit": {
+     "carta": "Equipo de selección:\n\nMe interesa el cargo de Analista de Conciliaciones de Cartera en Bogotá. [tu razón: una frase sobre por qué esta empresa o cargo]\n\nLa oferta pide conciliar cartera con prestadores y proveedores y depurar saldos. En mi cargo como Analista Administrativa en Dentons gestioné cuentas por cobrar y el recaudo oportuno, incluida la expedición de certificados de retención. También ejecuté conciliaciones periódicas y elaboré informes de conciliación para proveedores internacionales, integrando información financiera y contable.\n\nPiden registrar y validar información en sistemas contables. Yo registré, validé y analizé transacciones en el ERP Odoo, con custodia de soportes.\n\nPiden reportar saldos y novedades a otras áreas. Fui punto de consulta para pagos, anticipos, legalizaciones e informes financieros, dando soporte a varias áreas. Además apoyé informes de gestión administrativa y control presupuestal.\n\nSoy Profesional en Administración de Empresas (Fundación Universitaria del Área Andina, 2024) y tomé el curso de Excel Avanzado y Fundamentos de Power BI en Colsubsidio CET (2026). La oferta pide Excel intermedio-avanzado; el curso lo cubre, pero no lo he usado en un cargo.\n\nQuedo atenta a una conversación sobre el cargo.\n\nCordialmente,\nJ. Osorio",
+     "logros": [
+      "Gestionó cuentas por cobrar y el recaudo oportuno, incluida la expedición de certificados de retención (Analista Administrativa, Dentons, 2020–2026).",
+      "Elaboró informes de conciliación para proveedores internacionales integrando información financiera y contable.",
+      "Ejecutó conciliaciones periódicas y apoyó informes de gestión administrativa y control presupuestal."
+     ],
+     "palabras_clave": [
+      "conciliación de cartera",
+      "depuración de saldos",
+      "prestadores",
+      "proveedores",
+      "Excel",
+      "BUSCARV",
+      "estados de cuenta",
+      "notas débito/crédito"
+     ],
+     "encaje": {
+      "requisitos": [
+       {
+        "requisito": "Conciliación de cartera con prestadores y proveedores",
+        "tipo": "imprescindible",
+        "estado": "cumple",
+        "evidencia": "Ejecutó conciliaciones periódicas y elaboró informes de conciliación para proveedores internacionales."
+       },
+       {
+        "requisito": "Mínimo 2 años en conciliación de cartera",
+        "tipo": "imprescindible",
+        "estado": "en_parte",
+        "evidencia": "Gestionó cuentas por cobrar y recaudo en Dentons (2020–2026); no dice \"sector salud\"."
+       },
+       {
+        "requisito": "Sistemas contables aplicados al sector salud",
+        "tipo": "imprescindible",
+        "estado": "no",
+        "evidencia": "Usó el ERP Odoo; nada muestra sector salud."
+       },
+       {
+        "requisito": "Excel intermedio–avanzado (BUSCARV, BUSCARX)",
+        "tipo": "imprescindible",
+        "estado": "en_parte",
+        "evidencia": "Curso de Excel Avanzado (Colsubsidio CET, 2026); no hay uso en un cargo."
+       },
+       {
+        "requisito": "Verificar retenciones y novedades contables",
+        "tipo": "deseable",
+        "estado": "cumple",
+        "evidencia": "Expidió certificados de retención."
+       },
+       {
+        "requisito": "Profesional o tecnólogo del área administrativa",
+        "tipo": "imprescindible",
+        "estado": "cumple",
+        "evidencia": "Profesional en Administración de Empresas (Areandina, 2024)."
+       }
+      ],
+      "veredicto": "intentar",
+      "motivo": "3 cumple, 2 en parte y 1 no de 6 requisitos. Vale la pena si confirman contrato indefinido y se atiende la falta de experiencia en el sector salud."
+     },
+     "preguntas": [
+      "¿Has trabajado cartera o conciliaciones con entidades de salud? Si sí, agrégalo a tu CV.",
+      "¿Has usado BUSCARV o BUSCARX en tu trabajo? Si sí, agrégalo a tu CV."
+     ]
+    },
+    "estado": "nueva",
+    "fuentes": [
+     {
+      "portal": "elempleo",
+      "url": "https://www.elempleo.com/co/ofertas-trabajo/analista-conciliaciones-cartera-bogota-1886812579",
+      "fecha_publicacion": "2026-12-22",
+      "salario_texto": "$4 a $4,5 millones",
+      "contrato": "Contrato Definido"
+     }
+    ],
+    "motivo_fuente": "Única publicación encontrada (elempleo, con salario y modalidad)."
    }
   }
  ]
