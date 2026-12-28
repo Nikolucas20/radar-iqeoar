@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 7375,
+    "descartadas": 7463,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 4,
-    "notas": "Ronda 25/12 (17:04): portales.json nuevo (generado 25/12 18:15 UTC, 62 ofertas). Ninguna nueva válida: casi todas Computrabajo/LinkedIn con obra o labor, término fijo, salario <$2,8M, presenciales, cargos fuera de los 4 o de HR/finanzas. Indeed: 2 búsquedas remoto (sin resultados útiles). Sin verificar por falta de modalidad en la descripción: Rentokil Analista de Cartera Senior (indefinido, salario a convenir, Computrabajo/LinkedIn 4506187989); Analista administrativo agencia de marketing $2,8M+comisiones indefinido (Computrabajo, funciones de verificación de pagos y cobro, modalidad no indicada). Marsh Analista de Operaciones en Seguros (híbrido) es solo para personas con discapacidad certificada y no es de los 4 cargos. Pendientes manuales anteriores: Brigard Urrutia Analista Cartera y Facturación https://to.indeed.com/aazzh9gcx2pg ; Magneto Analista de Gestión de Cobro https://www.magneto365.com/co/trabajos/ofertas-empleo-de-analista-cobro ; Stefanini Analista de Cartera https://www.linkedin.com/jobs/view/4503135449 ; La Ascensión Asistente de Cartera https://www.linkedin.com/jobs/view/4505686519 ; Ascensus Asistente Administrativa Dpto. Legal (híbrido, $4,2M, no verificable).",
-    "revisadas": 7472,
-    "ultima_ejecucion": "2026-12-25T17:04:19-05:00"
+    "notas": "Ronda 28/12 (07:04): portales.json (generado 26/12 01:52 UTC, 62 ofertas) e Indeed (4 búsquedas; remoto sin resultados útiles) y 4 WebSearch. Ninguna nueva válida: presenciales (Protección $3,2M indefinido, Grupo Shalom $2,65M, Comeco, The Factory HKA), término fijo/obra o labor, salario <$2,8M, cargos fuera de los 4 o de finanzas, o Famisanar (contrato definido). Sin verificar por falta de modalidad: Rentokil Analista de Cartera Senior (indefinido, a convenir) https://www.linkedin.com/jobs/view/4506187989 ; Aintercarga Asistente Administrativa (compras, sin salario ni modalidad) https://to.indeed.com/aaz7mjw26f2f ; Elempleo Analista de cartera SAP FI-AR híbrido indefinido (23/11, sin salario, no abrible). Pendientes manuales: Brigard Urrutia Analista Cartera y Facturación https://to.indeed.com/aa2ybd4gcbs4 (sin salario ni modalidad, pide inglés B2, incluye facturación); Magneto Analista de Gestión de Cobro; Stefanini Analista de Cartera https://www.linkedin.com/jobs/view/4503135449 ; Computrabajo Analista de Cartera Bilingüe Portugués B1 híbrido indefinido.",
+    "revisadas": 7560,
+    "ultima_ejecucion": "2026-12-28T07:04:20-05:00"
   },
   "ofertas": [
     {
