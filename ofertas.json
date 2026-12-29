@@ -1,15 +1,15 @@
 {
  "meta": {
-  "descartadas": 7581,
+  "descartadas": 7607,
   "fuentes": [
    "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
    "Indeed (conector)",
    "WebSearch"
   ],
   "guardadas": 5,
-  "notas": "Ronda 28/12 (17:04): portales.json nuevo (21:56 UTC): 64 ofertas evaluadas; guardada Famisanar Analista Conciliaciones Cartera (contrato 'Definido', por verificar). Indeed: 4 búsquedas; Shalom Analista de Cartera $2,65M presencial y Empresa Colombiana de Logistica presencial, descartadas. Pendientes manuales (sin modalidad/salario publicado): Seguros Falabella Analista Administrativo https://www.linkedin.com/jobs/view/ (LinkedIn, gestión de proveedores y control presupuestal, Bogotá); La Ascensión Asistente de Cartera (indefinido, SAP, incluye facturación); Rentokil Analista de Cartera Senior; Stefanini Analista de Cartera https://www.linkedin.com/jobs/view/4503135449 ; Brigard Urrutia Analista Cartera y Facturación https://to.indeed.com/aa2ybd4gcbs4 ; Computrabajo Analista de Cartera Bilingüe Portugués B1.",
-  "revisadas": 7680,
-  "ultima_ejecucion": "2026-12-28T17:05:02-05:00"
+  "notas": "Ronda 29/12 (07:04): portales.json sin cambios (mismo del 28/12 21:56 UTC, ya evaluado). Indeed: 4 búsquedas (2 remoto sin resultados); detalle de Protección Analista de Cartera $3,2M indefinido (presencial), Comeco (presencial, $ no publicado), Hedaga ($2,5M término fijo, presencial), La Dolcezza ($2,5M, presencial), Maderformas ($1,75M, presencial): todas descartadas. WebSearch: 6 búsquedas, sin ofertas nuevas que cumplan (FreightWise/Siscomputo $2-2,5M; Colsubsidio Analista de Cartera híbrido $2-2,5M de abril). Sin ofertas nuevas guardadas. Pendientes manuales de la ronda anterior siguen vigentes.",
+  "revisadas": 7706,
+  "ultima_ejecucion": "2026-12-29T07:10:00-05:00"
  },
  "ofertas": [
   {
