@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 7631,
+    "descartadas": 7655,
     "fuentes": [
       "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 5,
-    "notas": "Ronda 29/12 (12:04): portales.json sin cambios (generado 28/12 21:56 UTC, ya evaluado). Indeed: 2 búsquedas (Analista Administrativa y Asistente de Cartera, Bogotá); detalle: Empresa Colombiana de Logística (presencial), Grupo Shalom Analista de Cartera ($2,65M, 100% presencial), The Factory HKA ($2,1-2,5M, presencial): descartadas. WebSearch: 1 búsqueda; Adecco cartera bilingüe portugués (muro de idioma) y Magneto Analista de Gestión de Cobro (confidencial) quedan como pendientes manuales, Magneto no accesible desde el entorno. Sin ofertas nuevas guardadas.",
-    "revisadas": 7730,
-    "ultima_ejecucion": "2026-12-29T12:08:00-05:00"
+    "notas": "Ronda 29/12 (17:04): portales.json sin cambios (28/12 21:56 UTC, ya evaluado). Indeed: 3 búsquedas (Analista Administrativa y Analista de Cartera remoto; Asistente Administrativa Bogotá); detalle: Talento Estratégico ($2,5M, 100% presencial), Aintercarga (sin salario ni modalidad, 1-2 años, aduanero), Controles Inteligentes CI24 (nómina/RRHH, sin salario ni modalidad): descartadas. WebSearch: 2 búsquedas; Adecco cartera bilingüe portugués (muro de idioma) sigue como pendiente manual. Sin ofertas nuevas guardadas.",
+    "revisadas": 7754,
+    "ultima_ejecucion": "2026-12-29T17:10:00-05:00"
   },
   "ofertas": [
     {
