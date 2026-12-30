@@ -1,15 +1,15 @@
 {
  "meta": {
-  "descartadas": 7685,
+  "descartadas": 7699,
   "fuentes": [
    "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
    "Indeed (conector)",
    "WebSearch"
   ],
   "guardadas": 5,
-  "notas": "Ronda 30/12 (07:04): portales.json sin cambios (28/12 21:56 UTC, ya evaluado). Indeed: 4 búsquedas (Analista Administrativa y Analista de Cartera Bogotá; Asistente de Cartera y Asistente Administrativa remoto, sin resultados); detalle: Protección (presencial, $3,2M), Comeco (presencial, 1 año, facturación), GSK/aeronáutica ($1,8M, presencial), Primax/Outsourcing ($2,6M, presencial, call center): descartadas. WebSearch: 2 búsquedas sin ofertas nuevas verificables. Adecco cartera bilingüe portugués sigue como pendiente manual. Sin ofertas nuevas guardadas.",
-  "revisadas": 7784,
-  "ultima_ejecucion": "2026-12-30T07:10:00-05:00"
+  "notas": "Ronda 30/12 (12:04): portales.json sin cambios (29/12, ya evaluado). Indeed: 2 búsquedas (Analista de Cartera remoto sin resultados; Asistente Administrativa Bogotá: 10 títulos, la mayoría antiguos o sin salario); detalle: Talento Estratégico ($2,5M, 100% presencial) descartada; Aintercarga (publicada 15/12, sin modalidad, salario ni contrato) no se guarda por modalidad no confirmada, pendiente manual. WebSearch: 1 búsqueda sin ofertas nuevas verificables. Sin ofertas nuevas guardadas.",
+  "revisadas": 7798,
+  "ultima_ejecucion": "2026-12-30T12:10:00-05:00"
  },
  "ofertas": [
   {
@@ -225,29 +225,73 @@
    "id": "godoy-legal-asistente-administrativa"
   },
   {
-   "id": "fiberglass-colombia-analista-de-cartera-licencia-maternidad",
    "d": {
-    "titulo": "Analista de Cartera - Licencia de Maternidad",
-    "empresa": "FIBERGLASS COLOMBIA S.A.",
-    "url": "https://www.elempleo.com/co/ofertas-trabajo/analista-de-cartera-licencia-de-maternidad-1886812839",
-    "portal": "elempleo",
-    "fecha_publicacion": "2026-12-22",
-    "fecha_hallada": "2026-12-23",
-    "salario_texto": "$2,5 a $3 millones",
-    "salario_cop": 2500000,
-    "salario_max_cop": 3000000,
-    "contrato": "indefinido",
-    "modalidad": "hibrido",
-    "ciudad": "Bogotá",
     "categoria": "por_verificar",
-    "puntaje": 82,
-    "razones": [
-     "Cargo exacto (Analista de Cartera); coincide con cartera, cuentas por cobrar, recaudo y conciliaciones del CV.",
-     "El rango $2,5 a $3 M cruza el mínimo de $2,8 M: confirmar el salario real.",
-     "El título dice 'Licencia de Maternidad': puede ser un reemplazo temporal aunque el aviso diga indefinido; confirmar el contrato. Pide 5 años de experiencia."
+    "ciudad": "Bogotá",
+    "contrato": "indefinido",
+    "empresa": "FIBERGLASS COLOMBIA S.A.",
+    "estado": "nueva",
+    "fecha_hallada": "2026-12-23",
+    "fecha_publicacion": "2026-12-22",
+    "fuentes": [
+     {
+      "contrato": "indefinido",
+      "fecha_publicacion": "2026-12-22",
+      "portal": "elempleo",
+      "salario_texto": "$2,5 a $3 millones",
+      "url": "https://www.elempleo.com/co/ofertas-trabajo/analista-de-cartera-licencia-de-maternidad-1886812839"
+     }
     ],
     "kit": {
      "carta": "Equipo de selección:\n\nMe interesa el cargo de Analista de Cartera en Fiberglass Colombia. [tu razón: una frase sobre por qué esta empresa o cargo]\n\nLa oferta pide gestionar y analizar las cuentas por cobrar. En Dentons gestioné cuentas por cobrar y el recaudo oportuno, incluida la expedición de certificados de retención.\n\nTambién piden la depuración y conciliación de saldos vencidos. Ejecuté conciliaciones periódicas y apoyé informes de gestión administrativa y control presupuestal. Además, elaboré informes de conciliación para proveedores internacionales, integrando información financiera y contable.\n\nPara el seguimiento de recaudos y la aplicación de pagos, registré, validé y analicé transacciones en el ERP Odoo, con custodia de soportes. Esa rutina me da orden con los registros y con los soportes de cada pago.\n\nSoy Profesional en Administración de Empresas (Fundación Universitaria del Área Andina, 2024) y tomé el curso de Excel Avanzado y Fundamentos de Power BI en Colsubsidio CET (2026), que sirve para los indicadores del área.\n\nPuedo ampliar cualquiera de estos puntos en una entrevista.\n\nQuedo atenta a conversar sobre el cargo y las condiciones del contrato.\n\nCordialmente,\nJ. Osorio",
+     "encaje": {
+      "motivo": "4 cumple, 2 en parte, 1 sin dato de 7 imprescindibles. Vale la pena si se confirman el salario y que el contrato sea indefinido, dado que es un reemplazo por licencia.",
+      "requisitos": [
+       {
+        "estado": "cumple",
+        "evidencia": "Gestionó cuentas por cobrar y el recaudo oportuno, incluida la expedición de certificados de retención (Analista Administrativa, Dentons, 2020–2026).",
+        "requisito": "Gestionar y analizar las cuentas por cobrar",
+        "tipo": "imprescindible"
+       },
+       {
+        "estado": "cumple",
+        "evidencia": "Ejecutó conciliaciones periódicas y apoyó informes de gestión administrativa y control presupuestal.",
+        "requisito": "Depuración y conciliación de saldos de cartera vencidos",
+        "tipo": "imprescindible"
+       },
+       {
+        "estado": "cumple",
+        "evidencia": "Registró, validó y analizó transacciones en el ERP Odoo, con custodia de soportes.",
+        "requisito": "Seguimiento a la aplicación de pagos y recaudos",
+        "tipo": "imprescindible"
+       },
+       {
+        "estado": "cumple",
+        "evidencia": "Profesional en Administración de Empresas – Fundación Universitaria del Área Andina (2024)",
+        "requisito": "Profesional en carreras administrativas",
+        "tipo": "imprescindible"
+       },
+       {
+        "estado": "en_parte",
+        "evidencia": "Tiene experiencia en un cargo administrativo con cuentas por cobrar (2020–2026); el CV no separa cuántos años fueron de cartera.",
+        "requisito": "5 años de experiencia",
+        "tipo": "imprescindible"
+       },
+       {
+        "estado": "en_parte",
+        "evidencia": "Apoyó informes de gestión administrativa; cursó Excel Avanzado y Fundamentos de Power BI (Colsubsidio CET, 2026).",
+        "requisito": "Generar los KPI del área y analizar indicadores de cartera",
+        "tipo": "imprescindible"
+       },
+       {
+        "estado": "sin_dato",
+        "evidencia": "El CV no lo menciona.",
+        "requisito": "Asignación de cupo de crédito y alta de clientes",
+        "tipo": "imprescindible"
+       }
+      ],
+      "veredicto": "intentar"
+     },
      "logros": [
       "Gestionó cuentas por cobrar y el recaudo oportuno, incluida la expedición de certificados de retención (Analista Administrativa, Dentons, 2020–2026).",
       "Ejecutó conciliaciones periódicas y apoyó informes de gestión administrativa y control presupuestal.",
@@ -263,97 +307,91 @@
       "indicadores de cartera",
       "cupo de crédito"
      ],
-     "encaje": {
-      "requisitos": [
-       {
-        "requisito": "Gestionar y analizar las cuentas por cobrar",
-        "tipo": "imprescindible",
-        "estado": "cumple",
-        "evidencia": "Gestionó cuentas por cobrar y el recaudo oportuno, incluida la expedición de certificados de retención (Analista Administrativa, Dentons, 2020–2026)."
-       },
-       {
-        "requisito": "Depuración y conciliación de saldos de cartera vencidos",
-        "tipo": "imprescindible",
-        "estado": "cumple",
-        "evidencia": "Ejecutó conciliaciones periódicas y apoyó informes de gestión administrativa y control presupuestal."
-       },
-       {
-        "requisito": "Seguimiento a la aplicación de pagos y recaudos",
-        "tipo": "imprescindible",
-        "estado": "cumple",
-        "evidencia": "Registró, validó y analizó transacciones en el ERP Odoo, con custodia de soportes."
-       },
-       {
-        "requisito": "Profesional en carreras administrativas",
-        "tipo": "imprescindible",
-        "estado": "cumple",
-        "evidencia": "Profesional en Administración de Empresas – Fundación Universitaria del Área Andina (2024)"
-       },
-       {
-        "requisito": "5 años de experiencia",
-        "tipo": "imprescindible",
-        "estado": "en_parte",
-        "evidencia": "Tiene experiencia en un cargo administrativo con cuentas por cobrar (2020–2026); el CV no separa cuántos años fueron de cartera."
-       },
-       {
-        "requisito": "Generar los KPI del área y analizar indicadores de cartera",
-        "tipo": "imprescindible",
-        "estado": "en_parte",
-        "evidencia": "Apoyó informes de gestión administrativa; cursó Excel Avanzado y Fundamentos de Power BI (Colsubsidio CET, 2026)."
-       },
-       {
-        "requisito": "Asignación de cupo de crédito y alta de clientes",
-        "tipo": "imprescindible",
-        "estado": "sin_dato",
-        "evidencia": "El CV no lo menciona."
-       }
-      ],
-      "veredicto": "intentar",
-      "motivo": "4 cumple, 2 en parte, 1 sin dato de 7 imprescindibles. Vale la pena si se confirman el salario y que el contrato sea indefinido, dado que es un reemplazo por licencia."
-     },
      "preguntas": [
       "¿Has asignado cupos de crédito o dado de alta clientes? Si lo hiciste, agrégalo a tu CV.",
       "¿Cuántos de tus años fueron manejando cartera? Dilo en el CV, porque la oferta pide 5 años.",
       "¿Generaste KPI de cartera? Si lo hiciste, agrega cuáles y con qué herramienta."
      ]
     },
-    "estado": "nueva",
-    "fuentes": [
-     {
-      "portal": "elempleo",
-      "url": "https://www.elempleo.com/co/ofertas-trabajo/analista-de-cartera-licencia-de-maternidad-1886812839",
-      "fecha_publicacion": "2026-12-22",
-      "salario_texto": "$2,5 a $3 millones",
-      "contrato": "indefinido"
-     }
+    "modalidad": "hibrido",
+    "motivo_fuente": "Única publicación encontrada.",
+    "portal": "elempleo",
+    "puntaje": 82,
+    "razones": [
+     "Cargo exacto (Analista de Cartera); coincide con cartera, cuentas por cobrar, recaudo y conciliaciones del CV.",
+     "El rango $2,5 a $3 M cruza el mínimo de $2,8 M: confirmar el salario real.",
+     "El título dice 'Licencia de Maternidad': puede ser un reemplazo temporal aunque el aviso diga indefinido; confirmar el contrato. Pide 5 años de experiencia."
     ],
-    "motivo_fuente": "Única publicación encontrada."
-   }
+    "salario_cop": 2500000,
+    "salario_max_cop": 3000000,
+    "salario_texto": "$2,5 a $3 millones",
+    "titulo": "Analista de Cartera - Licencia de Maternidad",
+    "url": "https://www.elempleo.com/co/ofertas-trabajo/analista-de-cartera-licencia-de-maternidad-1886812839"
+   },
+   "id": "fiberglass-colombia-analista-de-cartera-licencia-maternidad"
   },
   {
-   "id": "atlas-copco-colombia-especialista-credito-y-cobranza",
    "d": {
-    "titulo": "Especialista credito y cobranza",
-    "empresa": "ATLAS COPCO COLOMBIA",
-    "url": "https://www.elempleo.com/co/ofertas-trabajo/especialista-credito-y-cobranza-1886813058",
-    "portal": "elempleo",
-    "fecha_publicacion": "2026-12-23",
-    "fecha_hallada": "2026-12-23",
-    "salario_texto": "$4 a $4,5 millones",
-    "salario_cop": 4000000,
-    "salario_max_cop": 4500000,
-    "contrato": "indefinido",
-    "modalidad": "hibrido",
-    "ciudad": "Bogotá",
     "categoria": "cumple",
-    "puntaje": 61,
-    "razones": [
-     "Cobranza y cuentas por cobrar con salario $4 a $4,5 M, indefinido e híbrido en Bogotá.",
-     "Muro: pide inglés bilingüe C1 y el CV no muestra nivel de inglés.",
-     "Prefieren experiencia en centros de servicios compartidos; pide 1 año."
+    "ciudad": "Bogotá",
+    "contrato": "indefinido",
+    "empresa": "ATLAS COPCO COLOMBIA",
+    "estado": "nueva",
+    "fecha_hallada": "2026-12-23",
+    "fecha_publicacion": "2026-12-23",
+    "fuentes": [
+     {
+      "contrato": "indefinido",
+      "fecha_publicacion": "2026-12-23",
+      "portal": "elempleo",
+      "salario_texto": "$4 a $4,5 millones",
+      "url": "https://www.elempleo.com/co/ofertas-trabajo/especialista-credito-y-cobranza-1886813058"
+     }
     ],
     "kit": {
      "carta": "Equipo de selección:\n\nMe interesa el cargo de Especialista de Crédito y Cobranza en Atlas Copco Colombia. [tu razón: una frase sobre por qué esta empresa o cargo]\n\nLa oferta pide seguimiento a las cuentas por cobrar y a los saldos vencidos. En Dentons gestioné cuentas por cobrar y el recaudo oportuno, incluida la expedición de certificados de retención.\n\nTambién piden investigar y resolver discrepancias en pagos. Ejecuté conciliaciones periódicas y elaboré informes de conciliación para proveedores internacionales, integrando información financiera y contable.\n\nPara los reportes y extractos del calendario definido, apoyé informes de gestión administrativa y control presupuestal, y registré, validé y analicé transacciones en el ERP Odoo, con custodia de soportes.\n\nSoy Profesional en Administración de Empresas (Fundación Universitaria del Área Andina, 2024). En 2026 tomé el curso de Excel Avanzado y Fundamentos de Power BI en Colsubsidio CET.\n\nSobre el requisito de inglés C1, no tengo un nivel certificado en mi hoja de vida y prefiero decirlo desde el inicio.\n\nPuedo ampliar cualquiera de estos puntos en una entrevista.\n\nQuedo atenta a conversar sobre el cargo.\n\nCordialmente,\nJ. Osorio",
+     "encaje": {
+      "motivo": "3 cumple, 1 en parte, 1 sin dato de 5 imprescindibles. El inglés C1 es un muro posible: solo vale la pena si tiene ese nivel y puede demostrarlo.",
+      "requisitos": [
+       {
+        "estado": "sin_dato",
+        "evidencia": "El CV no menciona inglés.",
+        "requisito": "Bilingüe (inglés C1)",
+        "tipo": "imprescindible"
+       },
+       {
+        "estado": "cumple",
+        "evidencia": "Gestionó cuentas por cobrar y el recaudo oportuno, incluida la expedición de certificados de retención (Analista Administrativa, Dentons, 2020–2026).",
+        "requisito": "Experiencia en gestión de cuentas por cobrar",
+        "tipo": "imprescindible"
+       },
+       {
+        "estado": "en_parte",
+        "evidencia": "Gestionó cuentas por cobrar y el recaudo oportuno, incluida la expedición de certificados de retención (Analista Administrativa, Dentons, 2020–2026).",
+        "requisito": "Monitorear la antigüedad de cartera y dar seguimiento a saldos vencidos",
+        "tipo": "imprescindible"
+       },
+       {
+        "estado": "cumple",
+        "evidencia": "Elaboró informes de conciliación para proveedores internacionales integrando información financiera y contable.",
+        "requisito": "Resolver discrepancias en pagos y reclamaciones",
+        "tipo": "imprescindible"
+       },
+       {
+        "estado": "cumple",
+        "evidencia": "Ejecutó conciliaciones periódicas y apoyó informes de gestión administrativa y control presupuestal.",
+        "requisito": "Generar reportes según el calendario definido",
+        "tipo": "imprescindible"
+       },
+       {
+        "estado": "sin_dato",
+        "evidencia": "El CV no lo menciona.",
+        "requisito": "Experiencia en centros de servicios compartidos",
+        "tipo": "deseable"
+       }
+      ],
+      "veredicto": "intentar"
+     },
      "logros": [
       "Gestionó cuentas por cobrar y el recaudo oportuno, incluida la expedición de certificados de retención (Analista Administrativa, Dentons, 2020–2026).",
       "Ejecutó conciliaciones periódicas y apoyó informes de gestión administrativa y control presupuestal.",
@@ -369,91 +407,91 @@
       "DSO",
       "bilingüe C1"
      ],
-     "encaje": {
-      "requisitos": [
-       {
-        "requisito": "Bilingüe (inglés C1)",
-        "tipo": "imprescindible",
-        "estado": "sin_dato",
-        "evidencia": "El CV no menciona inglés."
-       },
-       {
-        "requisito": "Experiencia en gestión de cuentas por cobrar",
-        "tipo": "imprescindible",
-        "estado": "cumple",
-        "evidencia": "Gestionó cuentas por cobrar y el recaudo oportuno, incluida la expedición de certificados de retención (Analista Administrativa, Dentons, 2020–2026)."
-       },
-       {
-        "requisito": "Monitorear la antigüedad de cartera y dar seguimiento a saldos vencidos",
-        "tipo": "imprescindible",
-        "estado": "en_parte",
-        "evidencia": "Gestionó cuentas por cobrar y el recaudo oportuno, incluida la expedición de certificados de retención (Analista Administrativa, Dentons, 2020–2026)."
-       },
-       {
-        "requisito": "Resolver discrepancias en pagos y reclamaciones",
-        "tipo": "imprescindible",
-        "estado": "cumple",
-        "evidencia": "Elaboró informes de conciliación para proveedores internacionales integrando información financiera y contable."
-       },
-       {
-        "requisito": "Generar reportes según el calendario definido",
-        "tipo": "imprescindible",
-        "estado": "cumple",
-        "evidencia": "Ejecutó conciliaciones periódicas y apoyó informes de gestión administrativa y control presupuestal."
-       },
-       {
-        "requisito": "Experiencia en centros de servicios compartidos",
-        "tipo": "deseable",
-        "estado": "sin_dato",
-        "evidencia": "El CV no lo menciona."
-       }
-      ],
-      "veredicto": "intentar",
-      "motivo": "3 cumple, 1 en parte, 1 sin dato de 5 imprescindibles. El inglés C1 es un muro posible: solo vale la pena si tiene ese nivel y puede demostrarlo."
-     },
      "preguntas": [
       "¿Tienes inglés C1 o un certificado? Si lo tienes, agrégalo a tu CV.",
       "¿Has contactado clientes por correo o teléfono para cobrar? Si lo hiciste, agrégalo a tu CV.",
       "¿Has trabajado con clientes internacionales en cobranza? Si lo hiciste, agrégalo a tu CV."
      ]
     },
-    "estado": "nueva",
-    "fuentes": [
-     {
-      "portal": "elempleo",
-      "url": "https://www.elempleo.com/co/ofertas-trabajo/especialista-credito-y-cobranza-1886813058",
-      "fecha_publicacion": "2026-12-23",
-      "salario_texto": "$4 a $4,5 millones",
-      "contrato": "indefinido"
-     }
-    ],
-    "motivo_fuente": "Única publicación encontrada."
-   }
-  },
-  {
-   "id": "famisanar-analista-conciliaciones-cartera-bogota",
-   "d": {
-    "titulo": "Analista Conciliaciones Cartera - Bogotá",
-    "empresa": "FAMISANAR",
-    "url": "https://www.elempleo.com/co/ofertas-trabajo/analista-conciliaciones-cartera-bogota-1886812579",
+    "modalidad": "hibrido",
+    "motivo_fuente": "Única publicación encontrada.",
     "portal": "elempleo",
-    "fecha_publicacion": "2026-12-22",
-    "fecha_hallada": "2026-12-28",
-    "salario_texto": "$4 a $4,5 millones",
+    "puntaje": 61,
+    "razones": [
+     "Cobranza y cuentas por cobrar con salario $4 a $4,5 M, indefinido e híbrido en Bogotá.",
+     "Muro: pide inglés bilingüe C1 y el CV no muestra nivel de inglés.",
+     "Prefieren experiencia en centros de servicios compartidos; pide 1 año."
+    ],
     "salario_cop": 4000000,
     "salario_max_cop": 4500000,
-    "contrato": null,
-    "modalidad": "hibrido",
-    "ciudad": "Bogotá",
+    "salario_texto": "$4 a $4,5 millones",
+    "titulo": "Especialista credito y cobranza",
+    "url": "https://www.elempleo.com/co/ofertas-trabajo/especialista-credito-y-cobranza-1886813058"
+   },
+   "id": "atlas-copco-colombia-especialista-credito-y-cobranza"
+  },
+  {
+   "d": {
     "categoria": "por_verificar",
-    "puntaje": 74,
-    "razones": [
-     "Cartera con prestadores y proveedores; híbrido en Bogotá y salario de $4 a $4,5 M.",
-     "El contrato figura como \"Contrato Definido\": confirma si es indefinido o a término fijo antes de postular.",
-     "Parte de las funciones son contables (cruces, notas débito/crédito, cuentas contables); revisa que sea cartera y no contabilidad."
+    "ciudad": "Bogotá",
+    "contrato": null,
+    "empresa": "FAMISANAR",
+    "estado": "nueva",
+    "fecha_hallada": "2026-12-28",
+    "fecha_publicacion": "2026-12-22",
+    "fuentes": [
+     {
+      "contrato": "Contrato Definido",
+      "fecha_publicacion": "2026-12-22",
+      "portal": "elempleo",
+      "salario_texto": "$4 a $4,5 millones",
+      "url": "https://www.elempleo.com/co/ofertas-trabajo/analista-conciliaciones-cartera-bogota-1886812579"
+     }
     ],
     "kit": {
      "carta": "Equipo de selección:\n\nMe interesa el cargo de Analista de Conciliaciones de Cartera en Bogotá. [tu razón: una frase sobre por qué esta empresa o cargo]\n\nLa oferta pide conciliar cartera con prestadores y proveedores y depurar saldos. En mi cargo como Analista Administrativa en Dentons gestioné cuentas por cobrar y el recaudo oportuno, incluida la expedición de certificados de retención. También ejecuté conciliaciones periódicas y elaboré informes de conciliación para proveedores internacionales, integrando información financiera y contable.\n\nPiden registrar y validar información en sistemas contables. Yo registré, validé y analizé transacciones en el ERP Odoo, con custodia de soportes.\n\nPiden reportar saldos y novedades a otras áreas. Fui punto de consulta para pagos, anticipos, legalizaciones e informes financieros, dando soporte a varias áreas. Además apoyé informes de gestión administrativa y control presupuestal.\n\nSoy Profesional en Administración de Empresas (Fundación Universitaria del Área Andina, 2024) y tomé el curso de Excel Avanzado y Fundamentos de Power BI en Colsubsidio CET (2026). La oferta pide Excel intermedio-avanzado; el curso lo cubre, pero no lo he usado en un cargo.\n\nQuedo atenta a una conversación sobre el cargo.\n\nCordialmente,\nJ. Osorio",
+     "encaje": {
+      "motivo": "3 cumple, 2 en parte y 1 no de 6 requisitos. Vale la pena si confirman contrato indefinido y se atiende la falta de experiencia en el sector salud.",
+      "requisitos": [
+       {
+        "estado": "cumple",
+        "evidencia": "Ejecutó conciliaciones periódicas y elaboró informes de conciliación para proveedores internacionales.",
+        "requisito": "Conciliación de cartera con prestadores y proveedores",
+        "tipo": "imprescindible"
+       },
+       {
+        "estado": "en_parte",
+        "evidencia": "Gestionó cuentas por cobrar y recaudo en Dentons (2020–2026); no dice \"sector salud\".",
+        "requisito": "Mínimo 2 años en conciliación de cartera",
+        "tipo": "imprescindible"
+       },
+       {
+        "estado": "no",
+        "evidencia": "Usó el ERP Odoo; nada muestra sector salud.",
+        "requisito": "Sistemas contables aplicados al sector salud",
+        "tipo": "imprescindible"
+       },
+       {
+        "estado": "en_parte",
+        "evidencia": "Curso de Excel Avanzado (Colsubsidio CET, 2026); no hay uso en un cargo.",
+        "requisito": "Excel intermedio–avanzado (BUSCARV, BUSCARX)",
+        "tipo": "imprescindible"
+       },
+       {
+        "estado": "cumple",
+        "evidencia": "Expidió certificados de retención.",
+        "requisito": "Verificar retenciones y novedades contables",
+        "tipo": "deseable"
+       },
+       {
+        "estado": "cumple",
+        "evidencia": "Profesional en Administración de Empresas (Areandina, 2024).",
+        "requisito": "Profesional o tecnólogo del área administrativa",
+        "tipo": "imprescindible"
+       }
+      ],
+      "veredicto": "intentar"
+     },
      "logros": [
       "Gestionó cuentas por cobrar y el recaudo oportuno, incluida la expedición de certificados de retención (Analista Administrativa, Dentons, 2020–2026).",
       "Elaboró informes de conciliación para proveedores internacionales integrando información financiera y contable.",
@@ -469,65 +507,27 @@
       "estados de cuenta",
       "notas débito/crédito"
      ],
-     "encaje": {
-      "requisitos": [
-       {
-        "requisito": "Conciliación de cartera con prestadores y proveedores",
-        "tipo": "imprescindible",
-        "estado": "cumple",
-        "evidencia": "Ejecutó conciliaciones periódicas y elaboró informes de conciliación para proveedores internacionales."
-       },
-       {
-        "requisito": "Mínimo 2 años en conciliación de cartera",
-        "tipo": "imprescindible",
-        "estado": "en_parte",
-        "evidencia": "Gestionó cuentas por cobrar y recaudo en Dentons (2020–2026); no dice \"sector salud\"."
-       },
-       {
-        "requisito": "Sistemas contables aplicados al sector salud",
-        "tipo": "imprescindible",
-        "estado": "no",
-        "evidencia": "Usó el ERP Odoo; nada muestra sector salud."
-       },
-       {
-        "requisito": "Excel intermedio–avanzado (BUSCARV, BUSCARX)",
-        "tipo": "imprescindible",
-        "estado": "en_parte",
-        "evidencia": "Curso de Excel Avanzado (Colsubsidio CET, 2026); no hay uso en un cargo."
-       },
-       {
-        "requisito": "Verificar retenciones y novedades contables",
-        "tipo": "deseable",
-        "estado": "cumple",
-        "evidencia": "Expidió certificados de retención."
-       },
-       {
-        "requisito": "Profesional o tecnólogo del área administrativa",
-        "tipo": "imprescindible",
-        "estado": "cumple",
-        "evidencia": "Profesional en Administración de Empresas (Areandina, 2024)."
-       }
-      ],
-      "veredicto": "intentar",
-      "motivo": "3 cumple, 2 en parte y 1 no de 6 requisitos. Vale la pena si confirman contrato indefinido y se atiende la falta de experiencia en el sector salud."
-     },
      "preguntas": [
       "¿Has trabajado cartera o conciliaciones con entidades de salud? Si sí, agrégalo a tu CV.",
       "¿Has usado BUSCARV o BUSCARX en tu trabajo? Si sí, agrégalo a tu CV."
      ]
     },
-    "estado": "nueva",
-    "fuentes": [
-     {
-      "portal": "elempleo",
-      "url": "https://www.elempleo.com/co/ofertas-trabajo/analista-conciliaciones-cartera-bogota-1886812579",
-      "fecha_publicacion": "2026-12-22",
-      "salario_texto": "$4 a $4,5 millones",
-      "contrato": "Contrato Definido"
-     }
+    "modalidad": "hibrido",
+    "motivo_fuente": "Única publicación encontrada (elempleo, con salario y modalidad).",
+    "portal": "elempleo",
+    "puntaje": 74,
+    "razones": [
+     "Cartera con prestadores y proveedores; híbrido en Bogotá y salario de $4 a $4,5 M.",
+     "El contrato figura como \"Contrato Definido\": confirma si es indefinido o a término fijo antes de postular.",
+     "Parte de las funciones son contables (cruces, notas débito/crédito, cuentas contables); revisa que sea cartera y no contabilidad."
     ],
-    "motivo_fuente": "Única publicación encontrada (elempleo, con salario y modalidad)."
-   }
+    "salario_cop": 4000000,
+    "salario_max_cop": 4500000,
+    "salario_texto": "$4 a $4,5 millones",
+    "titulo": "Analista Conciliaciones Cartera - Bogotá",
+    "url": "https://www.elempleo.com/co/ofertas-trabajo/analista-conciliaciones-cartera-bogota-1886812579"
+   },
+   "id": "famisanar-analista-conciliaciones-cartera-bogota"
   }
  ]
 }
