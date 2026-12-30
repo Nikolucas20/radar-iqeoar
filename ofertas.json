@@ -1,15 +1,15 @@
 {
  "meta": {
-  "descartadas": 7699,
+  "descartadas": 7713,
   "fuentes": [
    "portales.json (elempleo, LinkedIn, Computrabajo, Magneto)",
    "Indeed (conector)",
    "WebSearch"
   ],
   "guardadas": 5,
-  "notas": "Ronda 30/12 (12:04): portales.json sin cambios (29/12, ya evaluado). Indeed: 2 búsquedas (Analista de Cartera remoto sin resultados; Asistente Administrativa Bogotá: 10 títulos, la mayoría antiguos o sin salario); detalle: Talento Estratégico ($2,5M, 100% presencial) descartada; Aintercarga (publicada 15/12, sin modalidad, salario ni contrato) no se guarda por modalidad no confirmada, pendiente manual. WebSearch: 1 búsqueda sin ofertas nuevas verificables. Sin ofertas nuevas guardadas.",
-  "revisadas": 7798,
-  "ultima_ejecucion": "2026-12-30T12:10:00-05:00"
+  "notas": "Ronda 30/12 (17:04): portales.json sin cambios (28/12, ya evaluado). Indeed: 2 búsquedas; detalle de 4 ofertas, todas descartadas: Protección (presencial), Grupo Shalom (100% presencial), Dumian (salario $1,8M, obra o labor), Especialista de Cartera y Libranzas (obra o labor, $5,7M). WebSearch: 2 búsquedas que solo devolvieron páginas de listado de elempleo sin ofertas individuales verificables (fecha, contrato o salario). Sin ofertas nuevas guardadas.",
+  "revisadas": 7812,
+  "ultima_ejecucion": "2026-12-30T17:10:00-05:00"
  },
  "ofertas": [
   {
