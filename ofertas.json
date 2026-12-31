@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 7743,
+    "descartadas": 7769,
     "fuentes": [
       "portales.json (28/12, ya evaluado)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 4,
-    "notas": "Ronda 31/12 (07:04): portales.json sin cambios (28/12, ya evaluado). Indeed: 4 búsquedas (2 sin resultados); detalle de 6 ofertas, todas descartadas: Empresa Colombiana de Logistica (presencial), Flor de Selva (presencial, tareas financieras), La Dolcezza (presencial, $2,5M), HEDAGA (presencial, término fijo, $2,5M), Multiempleos (presencial, $2,05M), The Factory HKA (presencial, $2,1-2,5M). WebSearch: 3 búsquedas; elempleo.com no se pudo abrir con WebFetch (dominio no permitido en la sesión), así que sus ofertas no se verificaron. Sin ofertas nuevas guardadas.",
-    "revisadas": 7842,
-    "ultima_ejecucion": "2026-12-31T07:04:11-05:00"
+    "notas": "Ronda 31/12 (12:04): portales.json sin cambios (28/12, ya evaluado). Indeed: 4 búsquedas; detalle de 6 ofertas, todas descartadas: Protección (presencial), Grupo Shalom (presencial, $2,65M, cuentas por pagar), Primax/Outsourcing (presencial, call center), Cartera y Libranzas (obra o labor), Comeco (presencial), maderformas (presencial, $1,75M). WebSearch: 2 búsquedas; co.computrabajo.com y magneto365.com no se pudieron abrir con WebFetch (dominios no permitidos en la sesión), así que la oferta de Adecco (cartera bilingüe portugués, híbrida, indefinida) y la de Magneto (cobro híbrido) no se verificaron. Solvo Global remota paga $2,5-2,7M (descartada). Sin ofertas nuevas guardadas.",
+    "revisadas": 7868,
+    "ultima_ejecucion": "2026-12-31T12:04:16-05:00"
   },
   "ofertas": [
     {
