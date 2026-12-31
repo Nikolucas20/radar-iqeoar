@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 7769,
+    "descartadas": 7790,
     "fuentes": [
       "portales.json (28/12, ya evaluado)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 4,
-    "notas": "Ronda 31/12 (12:04): portales.json sin cambios (28/12, ya evaluado). Indeed: 4 búsquedas; detalle de 6 ofertas, todas descartadas: Protección (presencial), Grupo Shalom (presencial, $2,65M, cuentas por pagar), Primax/Outsourcing (presencial, call center), Cartera y Libranzas (obra o labor), Comeco (presencial), maderformas (presencial, $1,75M). WebSearch: 2 búsquedas; co.computrabajo.com y magneto365.com no se pudieron abrir con WebFetch (dominios no permitidos en la sesión), así que la oferta de Adecco (cartera bilingüe portugués, híbrida, indefinida) y la de Magneto (cobro híbrido) no se verificaron. Solvo Global remota paga $2,5-2,7M (descartada). Sin ofertas nuevas guardadas.",
-    "revisadas": 7868,
-    "ultima_ejecucion": "2026-12-31T12:04:16-05:00"
+    "notas": "Ronda 31/12 (17:05): portales.json sin cambios (28/12, ya evaluado). Indeed: 4 búsquedas, detalle de 6 ofertas, todas descartadas: Studio creativo Asistente Administrativa ($2,8M pero presencial), Empresa Colombiana de Logística (presencial), Aintercarga (sin salario ni modalidad, sin confirmar), Talento Estratégico (presencial, $2,5M), The Factory HKA (presencial, $2,1-2,5M), Movictec (presencial, $1,9M). WebSearch: 3 búsquedas; elempleo.com, computrabajo y magneto365.com no se pueden abrir con WebFetch (dominios no permitidos en la sesión), así que no se verificaron las ofertas halladas ahí (Adecco cartera bilingüe portugués, Magneto cobro híbrido). Sin ofertas nuevas guardadas.",
+    "revisadas": 7889,
+    "ultima_ejecucion": "2026-12-31T17:05:00-05:00"
   },
   "ofertas": [
     {
