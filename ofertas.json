@@ -1,15 +1,15 @@
 {
   "meta": {
-    "descartadas": 7828,
+    "descartadas": 7842,
     "fuentes": [
       "portales.json (28/12, ya evaluado)",
       "Indeed (conector)",
       "WebSearch"
     ],
     "guardadas": 4,
-    "notas": "Ronda 01/01 (12:04): portales.json sin cambios (28/12, ya evaluado). Indeed: 3 búsquedas, detalle de 2 ofertas nuevas descartadas: COMECO (presencial) y Especialista Cartera y Libranzas (obra o labor, alternancia 3 días presenciales). Resto ya descartadas en la ronda previa. Remoto: casi sin resultados. WebSearch: 1 búsqueda; Freightwise/Fiducoldex/Talycap con salario bajo, tesorería/pagos o término fijo. Sin ofertas nuevas guardadas.",
-    "revisadas": 7927,
-    "ultima_ejecucion": "2027-01-01T12:05:00-05:00"
+    "notas": "Ronda 01/01 (17:04): portales.json sin cambios (28/12, ya evaluado). Indeed: 3 búsquedas (Bogotá y remoto); detalle de 3 ofertas nuevas descartadas: La Dolcezza (presencial, $2,5M), ICG Consulting (presencial), HEDAGA (presencial, término fijo, $2,5M). Remoto: sin resultados. WebSearch: 2 búsquedas sin ofertas verificables nuevas. Sin ofertas nuevas guardadas.",
+    "revisadas": 7941,
+    "ultima_ejecucion": "2027-01-01T17:05:00-05:00"
   },
   "ofertas": [
     {
