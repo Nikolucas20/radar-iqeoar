@@ -73,7 +73,14 @@
         "Credit and Collections Specialist",
         "Auxiliar Administrativo",
         "Asistente Administrativo",
-        "Técnico de Cartera"
+        "Técnico de Cartera",
+        "Gestora de Cobranza",
+        "Gestor de Cobranza",
+        "Gestor de Cartera",
+        "Auxiliar de Cobranza",
+        "Asistente de Recaudo",
+        "Asistente Administrativa y de Cartera",
+        "Auxiliar Administrativa y de Cartera"
     ],
     "nota_cargos": "Solo se buscan estos 4 cargos y sus sinónimos, en el área administrativa (ver 'area'). 'Auxiliar' entra como sinónimo porque en Colombia se usa igual que 'Asistente'; el filtro de salario descarta las de menor nivel.",
     "habilidades": {
