@@ -25,6 +25,7 @@ CARGOS = [
     "asistente administrativa", "asistente administrativo", "auxiliar administrativa",
     "analista de cartera", "analista de cartera y recaudo", "analista de recaudo", "analista de cobranza", "analista cuentas por cobrar",
     "asistente de cartera", "auxiliar de cartera", "asistente de cobranza",
+    "gestora de cobranza", "gestor de cartera", "auxiliar administrativa y de cartera",
 ]
 # El título tiene que ser de uno de los 4 cargos (o un sinónimo directo)...
 CARGO_OK = re.compile(
